@@ -1,34 +1,34 @@
 {
-  "checkedAt": "2026-12-14T07:57:56.495Z",
+  "checkedAt": "2026-12-15T05:11:25.327Z",
   "sources": {
     "TÜBİTAK": {
       "url": "https://tubitak.gov.tr/tr/duyuru",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 14,
       "failures": 0
     },
     "KOSGEB": {
       "url": "https://kosgeb.gov.tr/site/tr/genel/liste/4/haber",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 8,
       "failures": 0
     },
     "Ticaret Bakanlığı": {
       "url": "https://ticaret.gov.tr/duyurular",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "HIT-30": {
       "url": "https://hit30.sanayi.gov.tr/cagrilar",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 2,
       "failures": 0
@@ -36,84 +36,83 @@
     "SSB": {
       "url": "https://arge.ssb.gov.tr/",
       "checkedAt": "2026-12-08T20:29:53.484Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": false,
       "found": 14,
       "error": "Uygun duyuru bağlantısı bulunamadı; sayfa yapısı kontrol edilmeli",
-      "failures": 9
+      "failures": 10
     },
     "TÜBİTAK çağrı takvimi": {
       "url": "https://tubitak.gov.tr/tr/acik-cagrilar",
       "checkedAt": "2026-11-30T00:18:45.421Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": false,
       "found": 1,
       "unmatched": 0,
       "error": "Doğrulanabilir kod ve takvim içeren satır bulunamadı",
-      "failures": 27
+      "failures": 28
     },
     "DOĞAKA": {
       "url": "https://www.dogaka.gov.tr/duyurular",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": false,
       "error": "Kaynak okunamadı",
-      "failures": 64
+      "failures": 65
     },
     "TKDK": {
       "url": "https://www.tkdk.gov.tr/",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": false,
       "found": 6,
       "error": "fetch failed",
-      "failures": 8
+      "failures": 9
     },
     "TKDK çağrı ilanları": {
       "url": "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": false,
       "found": 1,
       "error": "fetch failed",
-      "failures": 8
+      "failures": 9
     },
     "Karacadağ Kalkınma Ajansı": {
       "url": "https://www.karacadag.gov.tr/duyurular/1/duyurular/",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 25,
       "failures": 0
     },
     "ETKB · Enerji Verimliliği": {
       "url": "https://enerjiverimliligi.enerji.gov.tr/Home/GetirDuyurularGuncel",
-      "checkedAt": "2026-12-13T02:57:11.208Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
-      "ok": false,
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
+      "ok": true,
       "found": 2,
-      "error": "Bağlantı hatası (ECONNRESET)",
-      "failures": 2
+      "failures": 0
     },
     "ETKB · Bakanlık Duyuru Arşivi": {
       "url": "https://duyuru.enerji.gov.tr/medya-duyurular-liste",
-      "checkedAt": "2026-12-14T07:56:54.210Z",
-      "attemptedAt": "2026-12-14T07:56:54.210Z",
+      "checkedAt": "2026-12-15T05:10:30.437Z",
+      "attemptedAt": "2026-12-15T05:10:30.437Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "AB Funding & Tenders": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
-      "checkedAt": "2026-12-14T07:55:51.156Z",
-      "attemptedAt": "2026-12-14T07:55:51.156Z",
+      "checkedAt": "2026-12-15T05:09:30.780Z",
+      "attemptedAt": "2026-12-15T05:09:30.780Z",
       "ok": true,
-      "found": 1066,
+      "found": 1067,
       "failures": 0
     },
     "TÜBİTAK 1831": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "attemptedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "attemptedAt": "2026-12-15T05:11:25.327Z",
       "ok": true,
       "documentHash": "e1a0769ccfefab704ceb1487a65da470f1ee7318a58a2ee2c949bd081200f7bf",
       "documentUrl": "https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme.pdf",
@@ -121,32 +120,32 @@
     },
     "TÜBİTAK 1507": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "attemptedAt": "2026-12-14T07:57:56.495Z",
-      "ok": true,
-      "found": 1,
-      "failures": 0
-    },
-    "TÜBİTAK 1501": {
-      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "attemptedAt": "2026-12-14T07:57:56.495Z",
-      "ok": true,
-      "found": 1,
-      "failures": 0
-    },
-    "TÜBİTAK 1832": {
-      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "attemptedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "attemptedAt": "2026-12-15T05:11:25.327Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1707": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-cagrisi",
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "attemptedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "attemptedAt": "2026-12-15T05:11:25.327Z",
+      "ok": true,
+      "found": 1,
+      "failures": 0
+    },
+    "TÜBİTAK 1501": {
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "attemptedAt": "2026-12-15T05:11:25.327Z",
+      "ok": true,
+      "found": 1,
+      "failures": 0
+    },
+    "TÜBİTAK 1832": {
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "attemptedAt": "2026-12-15T05:11:25.327Z",
       "ok": true,
       "found": 1,
       "failures": 0
@@ -164,8 +163,27 @@
       "companyScale": [
         "KOBİ"
       ],
-      "checkedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
       "hash": "52ef3b8537b140c27d1a16937fa6187943fcd137a2c917afbfa491ebe73a989a",
+      "noticeUrls": [
+        "https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi"
+      ],
+      "changes": []
+    },
+    "1707-2026-3": {
+      "key": "1707-2026-3",
+      "title": "Sipariş Ar-ge 2026-3 Çağrı Dokümanı",
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/Siparis_Ar-Ge_2026-3_Cagri_Dokumani-sure_uzatimi.pdf",
+      "openDate": "2026-09-01",
+      "deadline": "2026-11-27",
+      "preDeadline": "2026-11-25",
+      "applicants": "Türkiye’de yerleşik müşteri şirket, KOBİ tedarikçi ile birlikte başvurur. Dönem belgesindeki ek koşullar geçerlidir.",
+      "companyScale": [
+        "KOBİ",
+        "Büyük Ölçek"
+      ],
+      "checkedAt": "2026-12-15T05:11:25.327Z",
+      "hash": "d060290ab4f94424e413998e1bb9594790c0daaa317d1040a39efbd2bb60fd53",
       "noticeUrls": [
         "https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi"
       ],
@@ -182,7 +200,7 @@
       "companyScale": [
         "KOBİ"
       ],
-      "checkedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
       "hash": "10f733d7f6a2d0f8e728c63bdc119392f4373693e0c900fb42110c5cde704563",
       "noticeUrls": [],
       "changes": []
@@ -199,7 +217,7 @@
         "KOBİ",
         "Büyük Ölçek"
       ],
-      "checkedAt": "2026-12-14T07:57:56.495Z",
+      "checkedAt": "2026-12-15T05:11:25.327Z",
       "hash": "860aa379ce65536e81bbe02f6b5fa616b06233abb6f4d9369c7f8665a3a4f5fd",
       "noticeUrls": [],
       "conditionsChangedAt": "2026-12-09T21:03:01.882Z",
@@ -219,25 +237,6 @@
           "checkedAt": "2026-12-09T21:03:01.882Z"
         }
       ]
-    },
-    "1707-2026-3": {
-      "key": "1707-2026-3",
-      "title": "Sipariş Ar-ge 2026-3 Çağrı Dokümanı",
-      "url": "https://tubitak.gov.tr/sites/default/files/2026-11/Siparis_Ar-Ge_2026-3_Cagri_Dokumani-sure_uzatimi.pdf",
-      "openDate": "2026-09-01",
-      "deadline": "2026-11-27",
-      "preDeadline": "2026-11-25",
-      "applicants": "Türkiye’de yerleşik müşteri şirket, KOBİ tedarikçi ile birlikte başvurur. Dönem belgesindeki ek koşullar geçerlidir.",
-      "companyScale": [
-        "KOBİ",
-        "Büyük Ölçek"
-      ],
-      "checkedAt": "2026-12-14T07:57:56.495Z",
-      "hash": "d060290ab4f94424e413998e1bb9594790c0daaa317d1040a39efbd2bb60fd53",
-      "noticeUrls": [
-        "https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi"
-      ],
-      "changes": []
     }
   },
   "queue": [
@@ -828,15 +827,41 @@
       "linked": [],
       "firstSeen": "2026-12-03T13:30:05.970Z",
       "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı Açıldı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi",
+      "institution": "TÜBİTAK",
+      "kind": "Yeni çağrı adayı",
+      "linked": [],
+      "firstSeen": "2026-12-15T05:11:25.327Z",
+      "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "ERDERA 2027 Uluslararası Ortak Çağrısı Açıldı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi",
+      "institution": "TÜBİTAK",
+      "kind": "Yeni çağrı adayı",
+      "linked": [],
+      "firstSeen": "2026-12-15T05:11:25.327Z",
+      "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "4004 - Doğa Eğitimi ve Bilim Okulları ile 4005 - Yenilikçi Eğitim Uygulamaları Destek Programları Çağrılarının Başvuru Süresi Uzatıldı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/4004-doga-egitimi-ve-bilim-okullari-ile-4005-yenilikci-egitim-uygulamalari-destek-programlari-cagrilarinin-basvuru-suresi-uzatildi",
+      "institution": "TÜBİTAK",
+      "kind": "Değişiklik",
+      "linked": [],
+      "firstSeen": "2026-12-15T05:11:25.327Z",
+      "action": "Resmî koşullar incelenmeli"
     }
   ],
   "alerts": [
-    "SSB: art arda 9 başarısız kontrol",
-    "TÜBİTAK çağrı takvimi: art arda 27 başarısız kontrol",
-    "DOĞAKA: art arda 64 başarısız kontrol",
-    "TKDK: art arda 8 başarısız kontrol",
-    "TKDK çağrı ilanları: art arda 8 başarısız kontrol",
-    "ETKB · Enerji Verimliliği: art arda 2 başarısız kontrol",
+    "SSB: art arda 10 başarısız kontrol",
+    "TÜBİTAK çağrı takvimi: art arda 28 başarısız kontrol",
+    "DOĞAKA: art arda 65 başarısız kontrol",
+    "TKDK: art arda 9 başarısız kontrol",
+    "TKDK çağrı ilanları: art arda 9 başarısız kontrol",
     "1832-2026-3: dönem belgesi değişti; mali ve idari koşulları yeniden inceleyin",
     "51 duyuru 24 saatten uzun süredir inceleme bekliyor"
   ]
