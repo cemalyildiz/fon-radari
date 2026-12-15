@@ -22,7 +22,7 @@ export default async function Home() {
       ...[revisionIndexFor(evidenceUrl)].filter((url): url is string => Boolean(url)),
     ])];
     const urls = [evidenceUrl, ...additionalEvidence].filter(Boolean);
-    const alerts = evidenceAlerts(urls, evidence, snapshotTime);
+    const alerts = evidenceAlerts(urls, evidence, snapshotTime,review?.reviewedVersions);
     const status = c.hit30Topic ? observedHit30Status(evidence[hit30CallsUrl], c.hit30Topic, snapshotTime) : c.status;
     const hit30CheckedAt = c.hit30Topic ? evidence[hit30CallsUrl]?.checkedAt : undefined;
     return {...c, ...review, status, hit30CheckedAt, additionalEvidence, evidenceAlerts: alerts, evidencePending: alerts.length > 0, sourceConditions: conditions[c.id]};

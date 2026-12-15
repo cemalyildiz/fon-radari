@@ -38,9 +38,12 @@ await Promise.all(Object.entries(programmes).map(async ([program,slug])=>{
         health(name,{url,checkedAt,attemptedAt:checkedAt,ok:true,documentHash:hash,documentUrl:doc.url});
         continue;
       }
-      const parsed=parseRound(doc,execFileSync('pdftotext',['-layout','-','-'],{input:pdf,timeout:10000,maxBuffer:4e6}).toString());
+      const text=execFileSync('pdftotext',['-layout','-','-'],{input:pdf,timeout:10000,maxBuffer:4e6}).toString();
+      const parsed=parseRound(doc,text);
       if(!parsed)throw Error(doc.key+': dönem veya takvim satırları doğrulanamadı');
-      rounds[doc.key]={...parsed,checkedAt,hash};
+      const conditionsHash=createHash('sha256').update(text.replace(/^(?:[ \t]*)(?:Kuruluş bazlı ön kayıt|Çağrı kapanış tarihi|Başvuru alma tarihi|Çağrının açılış tarihi)[^\n]*$/gimu,
+        line=>line.replace(/\b\d{1,2}(?:\.\d{2}\.| +[a-zçğıöşü]+ +)20\d\d\b/giu,'[tarih]')).replace(/\s+/g,' ').trim()).digest('hex');
+      rounds[doc.key]={...parsed,checkedAt,hash,conditionsHash};
     }
     if(program!=='1831') health(name,{url,checkedAt,attemptedAt:checkedAt,ok:true,found:docs.length});
   }catch(e){health(name,{url,attemptedAt:checkedAt,ok:false,error:e.message});alerts.push(name+': '+e.message)}
@@ -73,9 +76,10 @@ for(const row of Object.values(rounds)){
   const old=previous.rounds?.[row.key], base=byId.get('tubitak-'+row.key), cal=calendar.get(row.key);
   const baseline=old?.conflict?old.lastAccepted:old;
   row.noticeUrls=[...noticeLinks].filter(([,ids])=>ids.has('tubitak-'+row.key)).map(([url])=>url);
-  if(old?.hash && old.hash!==row.hash)row.conditionsChangedAt=checkedAt;
+  if(old?.hash && old.hash!==row.hash && old.conditionsHash!==row.conditionsHash)row.conditionsChangedAt=checkedAt;
   else if(old?.conditionsChangedAt)row.conditionsChangedAt=old.conditionsChangedAt;
-  if(row.conditionsChangedAt && !(Date.parse(base?.verifiedAt??'')>=Date.parse(row.conditionsChangedAt)))alerts.push(row.key+': dönem belgesi değişti; mali ve idari koşulları yeniden inceleyin');
+  if(base?.reviewedVersions?.[row.url]?.hash===row.hash)delete row.conditionsChangedAt;
+  if(row.conditionsChangedAt)alerts.push(row.key+': dönem belgesi değişti; mali ve idari koşulları yeniden inceleyin');
   row.changes=[...(old?.changes??[])];
   for(const field of ['openDate','preDeadline','deadline']){
     if(field!=='openDate' && localDay(row[field])<localDay(baseline?.[field]??base?.[field])){

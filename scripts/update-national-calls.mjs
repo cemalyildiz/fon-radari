@@ -38,7 +38,7 @@ try {
   const rows = extractCalendarIndex(html);
   const listed = listedMentoring1831(html, Date.parse(now));
   mentoring1831 = {ok: rows.length > 0 || listed, listed, checkedAt:now};
-  if (!rows.length) throw new Error('Doğrulanabilir kod ve takvim içeren satır bulunamadı');
+  if (!rows.length && !listed) throw new Error('Doğrulanabilir kod ve takvim içeren satır bulunamadı');
   const checked = await Promise.all(rows.map(async row => {
     try {
       const detail = await fetch(row.sourceUrl, {signal: AbortSignal.timeout(20000)});
@@ -54,8 +54,8 @@ try {
     ...calendars.map(row => [row.key, {...row, notCurrent:true}]),
     ...matches.map(row => [row.key, row]),
   ]).values()];
-  if (!matches.length) throw new Error('Liste ve çağrı ayrıntısında aynı takvim bulunamadı');
-  state['TÜBİTAK çağrı takvimi'] = {url: calendarIndex, checkedAt: now, attemptedAt: now, ok: true, found: matches.length, unmatched: rows.length - matches.length};
+  if (!matches.length && rows.length) throw new Error('Liste ve çağrı ayrıntısında aynı takvim bulunamadı');
+  state['TÜBİTAK çağrı takvimi'] = {url: calendarIndex, checkedAt: now, attemptedAt: now, ok: true, found: matches.length+Number(listed), unmatched: rows.length - matches.length};
   console.log(`TÜBİTAK takvimi: ${matches.length}/${rows.length} çağrı ayrıntısıyla eşleşti.`);
 } catch (error) {
   state['TÜBİTAK çağrı takvimi'] = {...state['TÜBİTAK çağrı takvimi'], url: calendarIndex, attemptedAt: now, ok: false, error: error.message};

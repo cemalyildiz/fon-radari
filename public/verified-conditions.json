@@ -1,5 +1,5 @@
 {
-  "tubitak-1832-2026-3": {"evidenceUrl":"https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf","verifiedFields":["openDate","deadline","applicants","fundingAmount","fundingType","supportRate","companyScale","application","duration","preDeadline"]},
+  "tubitak-1832-2026-3": {"verifiedAt":"2026-12-15","preDeadline":"2027-01-07","deadline":"2027-01-11","reviewedVersions":{"https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf":{"hash":"860aa379ce65536e81bbe02f6b5fa616b06233abb6f4d9369c7f8665a3a4f5fd","documentHash":null}},"evidenceUrl":"https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf","verifiedFields":["openDate","deadline","applicants","fundingAmount","fundingType","supportRate","companyScale","application","duration","preDeadline"]},
   "ahika-sanayi-verimlilik-2026": {"evidenceUrl":"https://www.ahika.gov.tr/destekler/ahika-acik-destek-programlari/2026-yili-sanayide-verimlilik-kalite-ve-kurumsallasma-teknik-destek-programi/","verifiedFields":["openDate","deadline","applicants","fundingAmount","fundingType","supportRate","companyScale","application"]},
   "sanayi-hit30-vehicles": {
     "evidenceUrl": "https://hit30.sanayi.gov.tr/cagrilar",
