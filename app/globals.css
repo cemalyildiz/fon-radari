@@ -1660,7 +1660,13 @@ footer > a:last-child {
 }
 
 .review-notes { margin-top: 28px; border-top: 1px solid #dae4e6; padding-top: 20px; }
-.review-notes .notice { flex-direction: column; gap: 6px; align-items: flex-start; line-height: 1.55; }
+.call-source-row { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; padding-right:40px; }
+.call-source-row a { background:var(--mint); color:var(--navy-900); padding:11px 15px; border-radius:7px; font-size:14px; font-weight:700; }
+.call-source-row a:hover, .call-source-row a:focus-visible { background:white; text-decoration:underline; }
+.card-facts dd + dd { margin-top:4px; font-weight:500; }
+.review-notes .notice { flex-direction: column; gap: 3px; align-items: flex-start; line-height: 1.5; margin-bottom:9px; padding:9px 12px; overflow-wrap:anywhere; }
+.review-notes .notice b { font-size:12px; }
+.review-notes .notice p { font-size:13px; }
 .review-notes .notice b, .status-badge { white-space: normal; }
 .detail-facts article, .card-facts div, .institution-badge { min-width: 0; overflow-wrap: anywhere; }
 .call-card-top, .card-bottom { flex-wrap: wrap; row-gap: 10px; }

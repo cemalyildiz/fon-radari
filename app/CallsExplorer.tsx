@@ -485,10 +485,7 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
                 </span>
               </div>
               <h3>{call.title}</h3>
-              {call.ttoRole && <p className="verification-note">TTO: {call.ttoRole}</p>}
               <p className="card-summary">{call.summary}</p>
-              <p className="verification-note">Kimler için: {call.applicantGroups?.join(", ") || "Henüz sınıflandırılmamış"}</p>
-              <p className="verification-note">{freshness(call, now)}</p>
               <div className="tag-row">
                 {Array.from(new Set([
                   ...(call.themes ?? call.tags).slice(0, 2),
@@ -505,8 +502,10 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
                   <dd>{call.fundingType}</dd>
                 </div>
                 <div>
-                  <dt>Firma ölçeği</dt>
-                  <dd>{call.companyScale.slice(0, 2).join(", ")}</dd>
+                  <dt>Kimler için / Ölçek</dt>
+                  <dd>{call.turkeyFundingExcluded ? "Türkiye’den fonlanamaz" : call.applicantGroups?.join(", ") || "Henüz sınıflandırılmamış"}</dd>
+                  {!!call.companyScale.length && <dd>{call.companyScale.join(", ")}</dd>}
+                  {call.ttoRole && <dd>TTO: {call.ttoRole}</dd>}
                 </div>
               </dl>
               <div className="card-bottom">
@@ -602,9 +601,14 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
               ×
             </button>
             <div className="modal-header">
-              <div className="institution-badge large">
-                <span>{selected.institutionShort.slice(0, 2).toUpperCase()}</span>
-                <div><b>{selected.institutionShort}</b><small>{selected.code}</small></div>
+              <div className="call-source-row">
+                <div className="institution-badge large">
+                  <span>{selected.institutionShort.slice(0, 2).toUpperCase()}</span>
+                  <div><b>{selected.institutionShort}</b><small>{selected.code}</small></div>
+                </div>
+                <a href={selected.sourceUrl} target="_blank" rel="noopener noreferrer" title={selected.sourceLabel}>
+                  Resmî çağrı sayfasını aç <span aria-hidden="true">↗</span>
+                </a>
               </div>
               <span className={`status-badge ${selected.status}`}><i />{selected.recordType === "program" ? "Program rehberi" : statusLabel(selected.status)}</span>
               <h2 id="detail-title">{selected.title}</h2>
@@ -677,9 +681,6 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
                 <span>Kaynak</span>
                 <b>{selected.sourceLabel}</b>
               </div>
-              <a href={selected.sourceUrl} target="_blank" rel="noreferrer">
-                Resmî çağrı sayfasını aç <span>↗</span>
-              </a>
             </div>
           </section>
         </div>
