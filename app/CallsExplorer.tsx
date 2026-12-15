@@ -616,22 +616,6 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
             </div>
 
             <div className="modal-body">
-              {selected.ttoRole && <div className="notice"><b>TTO: {selected.ttoRole}</b><p>{selected.ttoEligibility}</p></div>}
-              <div className="notice"><b>Veri durumu</b><p>{freshness(selected, now)}. Türkiye’den başvuru, firma ölçeği ve ortaklık koşullarını resmî kaynaktan teyit edin.</p></div>
-              {selected.sourceConditions?.ok && <div className="notice"><b>Otomatik sayfa erişim kontrolü · {formatDate(selected.sourceConditions.checkedAt, true)}</b><p>Resmî sayfa okunabildi. Bu işlem destek koşullarının doğrulandığı anlamına gelmez; otomatik metin eşleşmeleri kesin başvuru koşulu olarak gösterilmez.</p></div>}
-              {selected.verificationIssues?.map(issue => <div className="notice" key={issue.field}><b>Çözümlenmemiş kaynak çelişkisi</b><p>{issue.message}</p></div>)}
-              {selected.scheduleEvidence && <div className="notice"><b>Doğrulanmış dönem takvimi</b><p><a href={selected.scheduleEvidence.url}>Resmî dönem belgesi ↗</a> · Kontrol: {formatDate(selected.scheduleEvidence.checkedAt,true)} TSİ</p>
-                {selected.scheduleEvidence.noticeUrls?.map(url=><p key={url}><a href={url}>Resmî takvim değişikliği duyurusu ↗</a></p>)}
-                {selected.scheduleEvidence.changes.map((c,i)=><p key={i}>{c.field==='preDeadline'?'Ön kayıt':c.field==='deadline'?'Nihai kapanış':'Açılış'}: {formatDate(c.before,!dateOnly(c.before))} → {formatDate(c.after,!dateOnly(c.after))}</p>)}</div>}
-              {selected.calendarObservation && <div className="notice">
-                <b>{selected.calendarObservation.conflict ? "TÜBİTAK takvimi kayıtla uyuşmuyor" : "TÜBİTAK listesindeki başvuru takvimi"}</b>
-                <p>{formatDate(selected.calendarObservation.openDate, true)} – {formatDate(selected.calendarObservation.deadline, true)} (TSİ). Son eşleşme: {formatDate(selected.calendarObservation.checkedAt, true)}.</p>
-                <p>{selected.calendarObservation.notCurrent ? "Son taramada bu eşleşme yeniden doğrulanamadı; gösterilen önceki gözlemdir." : selected.calendarObservation.conflict ? "Önceki kayıtla fark var. Başvurudan önce resmî takvimi ve çağrı belgesini karşılaştırın." : "Liste ve çağrı sayfasındaki tarihler eşleşti. Bu kontrol başvuru koşullarını doğrulamaz."} <a href={selected.calendarObservation.sourceUrl} target="_blank" rel="noopener noreferrer">Resmî takvim</a></p>
-              </div>}
-              {selected.evidenceUrl && <VerificationDetails call={selected} />}
-              {selected.portalBudget && <div className="notice"><b>AB portalından alınan gösterge bütçe</b><p>Yalnız bu çağrı koduyla eşleşen satırlar gösterilir. Konu bütçesi tek bir firmaya verilen tutar değildir. Beklenen katkı garanti veya kesin üst limit değildir; bu aktarım Türkiye’den başvuru uygunluğunu doğrulamaz.</p></div>}
-              {!!selected.portalDocuments?.length && <div className="notice"><b>Portalın koşul belgeleri</b><p>Bağlantılar ilgili çağrının resmî koşul bölümünden alınmıştır. Belgelerin içerdiği istisnalar ayrıca kontrol edilmelidir.</p>{selected.portalDocuments.map((url, index) => <p key={url}><a href={url} target="_blank" rel="noopener noreferrer">AB koşul belgesi {index + 1}</a></p>)}</div>}
-              {selected.notice && <div className="notice"><b>Önemli not</b><p>{selected.notice}</p></div>}
               <div className="detail-facts">
                 <article><span>Kimler için?</span><b>{selected.turkeyFundingExcluded ? "Türkiye’de yerleşik kuruluşlar fonlanamaz" : selected.applicantGroups?.join(", ") || "Henüz sınıflandırılmamış"}</b></article>
                 <article><span>{calendarDisputed(selected) ? "Önceki takvim · güncel değil" : selected.followUpStages?.length ? selected.scope === "national" ? "Çevrimiçi başvuru" : "İlk uluslararası başvuru" : "Başvuru dönemi"}{selected.calendarDateOnly || selected.applicationType === "continuous" ? "" : " · Türkiye saati"}</span><b>{selected.recordType === "program" ? "Program rehberi — güncel başvuru kabulünü resmî kaynaktan kontrol edin" : selected.applicationType === "continuous" ? selected.status === "archived" ? "Başvuru sona erdi" : selected.status === "unknown" ? "Güncel başvuru kabulü doğrulanamadı" : "Sürekli başvuru — güncel kabul durumunu teyit edin" : `${formatDate(selected.openDate, !selected.calendarDateOnly && !selected.openingDateOnly)} – ${formatDate(selected.deadline, !selected.calendarDateOnly)}`}</b></article>
@@ -669,6 +653,24 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
                   <p key={link.url}><a href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a></p>
                 ))}
               </div>
+              <section className="review-notes" aria-label="Ek bilgiler ve doğrulama">
+                {selected.ttoRole && <div className="notice"><b>TTO: {selected.ttoRole}</b><p>{selected.ttoEligibility}</p></div>}
+                <div className="notice"><b>Veri durumu</b><p>{freshness(selected, now)}. Türkiye’den başvuru, firma ölçeği ve ortaklık koşullarını resmî kaynaktan teyit edin.</p></div>
+                {selected.sourceConditions?.ok && <div className="notice"><b>Otomatik sayfa erişim kontrolü · {formatDate(selected.sourceConditions.checkedAt, true)}</b><p>Resmî sayfa okunabildi. Bu işlem destek koşullarının doğrulandığı anlamına gelmez; otomatik metin eşleşmeleri kesin başvuru koşulu olarak gösterilmez.</p></div>}
+                {selected.verificationIssues?.map(issue => <div className="notice" key={issue.field}><b>Çözümlenmemiş kaynak çelişkisi</b><p>{issue.message}</p></div>)}
+                {selected.scheduleEvidence && <div className="notice"><b>Doğrulanmış dönem takvimi</b><p><a href={selected.scheduleEvidence.url}>Resmî dönem belgesi ↗</a> · Kontrol: {formatDate(selected.scheduleEvidence.checkedAt,true)} TSİ</p>
+                  {selected.scheduleEvidence.noticeUrls?.map(url=><p key={url}><a href={url}>Resmî takvim değişikliği duyurusu ↗</a></p>)}
+                  {selected.scheduleEvidence.changes.map((c,i)=><p key={i}>{c.field==='preDeadline'?'Ön kayıt':c.field==='deadline'?'Nihai kapanış':'Açılış'}: {formatDate(c.before,!dateOnly(c.before))} → {formatDate(c.after,!dateOnly(c.after))}</p>)}</div>}
+                {selected.calendarObservation && <div className="notice">
+                  <b>{selected.calendarObservation.conflict ? "TÜBİTAK takvimi kayıtla uyuşmuyor" : "TÜBİTAK listesindeki başvuru takvimi"}</b>
+                  <p>{formatDate(selected.calendarObservation.openDate, true)} – {formatDate(selected.calendarObservation.deadline, true)} (TSİ). Son eşleşme: {formatDate(selected.calendarObservation.checkedAt, true)}.</p>
+                  <p>{selected.calendarObservation.notCurrent ? "Son taramada bu eşleşme yeniden doğrulanamadı; gösterilen önceki gözlemdir." : selected.calendarObservation.conflict ? "Önceki kayıtla fark var. Başvurudan önce resmî takvimi ve çağrı belgesini karşılaştırın." : "Liste ve çağrı sayfasındaki tarihler eşleşti. Bu kontrol başvuru koşullarını doğrulamaz."} <a href={selected.calendarObservation.sourceUrl} target="_blank" rel="noopener noreferrer">Resmî takvim</a></p>
+                </div>}
+                {selected.evidenceUrl && <VerificationDetails call={selected} />}
+                {selected.portalBudget && <div className="notice"><b>AB portalından alınan gösterge bütçe</b><p>Yalnız bu çağrı koduyla eşleşen satırlar gösterilir. Konu bütçesi tek bir firmaya verilen tutar değildir. Beklenen katkı garanti veya kesin üst limit değildir; bu aktarım Türkiye’den başvuru uygunluğunu doğrulamaz.</p></div>}
+                {!!selected.portalDocuments?.length && <div className="notice"><b>Portalın koşul belgeleri</b><p>Bağlantılar ilgili çağrının resmî koşul bölümünden alınmıştır. Belgelerin içerdiği istisnalar ayrıca kontrol edilmelidir.</p>{selected.portalDocuments.map((url, index) => <p key={url}><a href={url} target="_blank" rel="noopener noreferrer">AB koşul belgesi {index + 1}</a></p>)}</div>}
+                {selected.notice && <div className="notice"><b>Önemli not</b><p>{selected.notice}</p></div>}
+              </section>
             </div>
             <div className="modal-footer">
               <div>
