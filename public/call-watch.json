@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-18T06:39:01.519Z",
+  "checkedAt": "2026-12-18T13:56:30.165Z",
   "sources": {
     "TÜBİTAK": {
       "url": "https://tubitak.gov.tr/tr/duyuru",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 14,
       "failures": 0
     },
     "KOSGEB": {
       "url": "https://kosgeb.gov.tr/site/tr/genel/liste/4/haber",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 8,
       "failures": 0
@@ -20,15 +20,16 @@
     "Ticaret Bakanlığı": {
       "url": "https://ticaret.gov.tr/duyurular",
       "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
-      "ok": true,
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
+      "ok": false,
       "found": 1,
-      "failures": 0
+      "error": "fetch failed",
+      "failures": 1
     },
     "HIT-30": {
       "url": "https://hit30.sanayi.gov.tr/cagrilar",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 2,
       "failures": 0
@@ -36,16 +37,16 @@
     "SSB": {
       "url": "https://arge.ssb.gov.tr/",
       "checkedAt": "2026-12-08T20:29:53.484Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": false,
       "found": 14,
       "error": "Uygun duyuru bağlantısı bulunamadı; sayfa yapısı kontrol edilmeli",
-      "failures": 22
+      "failures": 23
     },
     "TÜBİTAK çağrı takvimi": {
       "url": "https://tubitak.gov.tr/tr/acik-cagrilar",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 1,
       "unmatched": 0,
@@ -53,65 +54,65 @@
     },
     "DOĞAKA": {
       "url": "https://www.dogaka.gov.tr/duyurular",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": false,
       "error": "Kaynak okunamadı",
-      "failures": 77
+      "failures": 78
     },
     "TKDK": {
       "url": "https://www.tkdk.gov.tr/",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": false,
       "found": 6,
       "error": "fetch failed",
-      "failures": 21
+      "failures": 22
     },
     "TKDK çağrı ilanları": {
       "url": "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": false,
       "found": 1,
       "error": "fetch failed",
-      "failures": 21
+      "failures": 22
     },
     "Karacadağ Kalkınma Ajansı": {
       "url": "https://www.karacadag.gov.tr/duyurular/1/duyurular/",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 25,
       "failures": 0
     },
     "ETKB · Enerji Verimliliği": {
       "url": "https://enerjiverimliligi.enerji.gov.tr/Home/GetirDuyurularGuncel",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
       "found": 2,
       "failures": 0
     },
     "ETKB · Bakanlık Duyuru Arşivi": {
       "url": "https://duyuru.enerji.gov.tr/medya-duyurular-liste",
-      "checkedAt": "2026-12-18T06:38:03.293Z",
-      "attemptedAt": "2026-12-18T06:38:03.293Z",
+      "checkedAt": "2026-12-18T13:55:27.173Z",
+      "attemptedAt": "2026-12-18T13:55:27.173Z",
       "ok": true,
-      "found": 0,
+      "found": 2,
       "failures": 0
     },
     "AB Funding & Tenders": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
-      "checkedAt": "2026-12-18T06:37:03.060Z",
-      "attemptedAt": "2026-12-18T06:37:03.060Z",
+      "checkedAt": "2026-12-18T13:54:36.572Z",
+      "attemptedAt": "2026-12-18T13:54:36.572Z",
       "ok": true,
       "found": 1098,
       "failures": 0
     },
     "TÜBİTAK 1831": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
-      "checkedAt": "2026-12-18T06:39:01.519Z",
-      "attemptedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
+      "attemptedAt": "2026-12-18T13:56:30.165Z",
       "ok": true,
       "documentHash": "e1a0769ccfefab704ceb1487a65da470f1ee7318a58a2ee2c949bd081200f7bf",
       "documentUrl": "https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme.pdf",
@@ -119,32 +120,32 @@
     },
     "TÜBİTAK 1501": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
-      "checkedAt": "2026-12-18T06:39:01.519Z",
-      "attemptedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
+      "attemptedAt": "2026-12-18T13:56:30.165Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1507": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
-      "checkedAt": "2026-12-18T06:39:01.519Z",
-      "attemptedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
+      "attemptedAt": "2026-12-18T13:56:30.165Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1707": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-cagrisi",
-      "checkedAt": "2026-12-18T06:39:01.519Z",
-      "attemptedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
+      "attemptedAt": "2026-12-18T13:56:30.165Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1832": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-      "checkedAt": "2026-12-18T06:39:01.519Z",
-      "attemptedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
+      "attemptedAt": "2026-12-18T13:56:30.165Z",
       "ok": true,
       "found": 1,
       "failures": 0
@@ -162,7 +163,7 @@
       "companyScale": [
         "KOBİ"
       ],
-      "checkedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
       "hash": "10f733d7f6a2d0f8e728c63bdc119392f4373693e0c900fb42110c5cde704563",
       "conditionsHash": "55e012b687a59e47fdf9bb1e360a7730e9c09d52c10d7145ca109d902b528d7a",
       "noticeUrls": [],
@@ -179,7 +180,7 @@
       "companyScale": [
         "KOBİ"
       ],
-      "checkedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
       "hash": "52ef3b8537b140c27d1a16937fa6187943fcd137a2c917afbfa491ebe73a989a",
       "conditionsHash": "5c369c3ba16729eeed06bc8a391b3d1c891b6c2404f4c6f88555770be4453d65",
       "noticeUrls": [
@@ -199,7 +200,7 @@
         "KOBİ",
         "Büyük Ölçek"
       ],
-      "checkedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
       "hash": "d060290ab4f94424e413998e1bb9594790c0daaa317d1040a39efbd2bb60fd53",
       "conditionsHash": "3107f1d200cf199bfbb100dc3cb9aa3f09ddd2d976c400e8666958a8236402e4",
       "noticeUrls": [
@@ -219,7 +220,7 @@
         "KOBİ",
         "Büyük Ölçek"
       ],
-      "checkedAt": "2026-12-18T06:39:01.519Z",
+      "checkedAt": "2026-12-18T13:56:30.165Z",
       "hash": "860aa379ce65536e81bbe02f6b5fa616b06233abb6f4d9369c7f8665a3a4f5fd",
       "conditionsHash": "16d7bce9ecf4c538e55b26ff2b06d83c4a0507ab7f7daf556450fb4c120f2656",
       "noticeUrls": [],
@@ -865,13 +866,31 @@
       "linked": [],
       "firstSeen": "2026-12-16T01:15:00.123Z",
       "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "2027 Yılı Enerji Verimliliği Destek Bedelleri 18.12.2026",
+      "url": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30701",
+      "institution": "ETKB · Bakanlık Duyuru Arşivi",
+      "kind": "İnceleme gerekli",
+      "linked": [],
+      "firstSeen": "2026-12-18T13:56:30.165Z",
+      "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "2027 Yılı VAP Başvuru Duyuru 18.12.2026",
+      "url": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30700",
+      "institution": "ETKB · Bakanlık Duyuru Arşivi",
+      "kind": "İnceleme gerekli",
+      "linked": [],
+      "firstSeen": "2026-12-18T13:56:30.165Z",
+      "action": "Resmî koşullar incelenmeli"
     }
   ],
   "alerts": [
-    "SSB: art arda 22 başarısız kontrol",
-    "DOĞAKA: art arda 77 başarısız kontrol",
-    "TKDK: art arda 21 başarısız kontrol",
-    "TKDK çağrı ilanları: art arda 21 başarısız kontrol",
+    "SSB: art arda 23 başarısız kontrol",
+    "DOĞAKA: art arda 78 başarısız kontrol",
+    "TKDK: art arda 22 başarısız kontrol",
+    "TKDK çağrı ilanları: art arda 22 başarısız kontrol",
     "55 duyuru 24 saatten uzun süredir inceleme bekliyor"
   ]
 }
