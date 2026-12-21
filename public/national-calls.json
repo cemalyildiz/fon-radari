@@ -1,61 +1,61 @@
 {
-  "attemptedAt": "2026-12-21T02:09:27.936Z",
+  "attemptedAt": "2026-12-21T08:57:29.754Z",
   "sources": {
     "TÜBİTAK": {
       "url": "https://tubitak.gov.tr/tr/duyuru",
-      "checkedAt": "2026-12-21T02:09:27.936Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "checkedAt": "2026-12-21T08:57:29.754Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": true,
       "found": 14
     },
     "KOSGEB": {
       "url": "https://kosgeb.gov.tr/site/tr/genel/liste/4/haber",
-      "checkedAt": "2026-12-21T02:09:27.936Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "checkedAt": "2026-12-21T08:57:29.754Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": true,
       "found": 8
     },
     "Ticaret Bakanlığı": {
       "url": "https://ticaret.gov.tr/duyurular",
       "checkedAt": "2026-12-20T18:28:04.443Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "found": 1,
       "error": "fetch failed"
     },
     "HIT-30": {
       "url": "https://hit30.sanayi.gov.tr/cagrilar",
-      "checkedAt": "2026-12-21T02:09:27.936Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "checkedAt": "2026-12-21T08:57:29.754Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": true,
       "found": 2
     },
     "SSB": {
       "url": "https://arge.ssb.gov.tr/",
       "checkedAt": "2026-12-08T20:29:53.484Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "found": 14,
       "error": "Uygun duyuru bağlantısı bulunamadı; sayfa yapısı kontrol edilmeli"
     },
     "TÜBİTAK çağrı takvimi": {
       "url": "https://tubitak.gov.tr/tr/acik-cagrilar",
-      "checkedAt": "2026-12-21T02:09:27.936Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "checkedAt": "2026-12-21T08:57:29.754Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": true,
       "found": 1,
       "unmatched": 0
     },
     "DOĞAKA": {
       "url": "https://www.dogaka.gov.tr/duyurular",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "error": "Kaynak okunamadı"
     },
     "TKDK": {
       "url": "https://www.tkdk.gov.tr/",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "found": 6,
       "error": "fetch failed"
@@ -63,7 +63,7 @@
     "TKDK çağrı ilanları": {
       "url": "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "found": 1,
       "error": "fetch failed"
@@ -71,25 +71,25 @@
     "Karacadağ Kalkınma Ajansı": {
       "url": "https://www.karacadag.gov.tr/duyurular/1/duyurular/",
       "checkedAt": "2026-12-19T18:28:48.460Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
       "ok": false,
       "found": 25,
       "error": "HTTP 404"
     },
     "ETKB · Enerji Verimliliği": {
       "url": "https://enerjiverimliligi.enerji.gov.tr/Home/GetirDuyurularGuncel",
-      "checkedAt": "2026-12-20T22:26:30.425Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
-      "ok": false,
-      "found": 2,
-      "error": "Bağlantı hatası (ECONNRESET)"
+      "checkedAt": "2026-12-21T08:57:29.754Z",
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
+      "ok": true,
+      "found": 2
     },
     "ETKB · Bakanlık Duyuru Arşivi": {
       "url": "https://duyuru.enerji.gov.tr/medya-duyurular-liste",
       "checkedAt": "2026-12-21T02:09:27.936Z",
-      "attemptedAt": "2026-12-21T02:09:27.936Z",
-      "ok": true,
-      "found": 2
+      "attemptedAt": "2026-12-21T08:57:29.754Z",
+      "ok": false,
+      "found": 2,
+      "error": "Bakanlık duyuru arşivine erişilemedi"
     }
   },
   "calls": [
@@ -664,7 +664,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -692,7 +692,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -720,7 +720,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -776,7 +776,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1616,7 +1616,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1644,7 +1644,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1672,7 +1672,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1700,7 +1700,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1728,7 +1728,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1756,7 +1756,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1812,7 +1812,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1840,7 +1840,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1924,7 +1924,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1952,7 +1952,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -1980,7 +1980,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -2008,7 +2008,7 @@
       "openDate": "",
       "recordType": "program",
       "verification": "metadata",
-      "sourceCheckedAt": "2026-12-21T02:09:27.936Z",
+      "sourceCheckedAt": "2026-12-21T08:57:29.754Z",
       "verifiedAt": "",
       "applicants": "Resmî çağrı metninden doğrulanmalı",
       "companyScale": [],
@@ -2105,6 +2105,6 @@
   "mentoring1831": {
     "ok": true,
     "listed": true,
-    "checkedAt": "2026-12-21T02:09:27.936Z"
+    "checkedAt": "2026-12-21T08:57:29.754Z"
   }
 }
