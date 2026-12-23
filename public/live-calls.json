@@ -2,8 +2,8 @@
   "source": "European Commission Funding & Tenders Portal API",
   "schemaVersion": 2,
   "checkedAt": "2026-12-23T17:18:56.192Z",
-  "attemptedAt": "2026-12-23T17:18:56.192Z",
-  "degraded": false,
+  "attemptedAt": "2026-12-23T22:57:48.917Z",
+  "degraded": true,
   "scannedRecords": 15204,
   "pages": 159,
   "calls": [
