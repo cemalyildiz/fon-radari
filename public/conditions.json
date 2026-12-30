@@ -13,8 +13,9 @@
       "TÜBİTAK’a yapılacak başvurular çevrimiçi olarak PRODİS üzerinden gönderilecektir. Proje başvuruları aşağıdaki ölçütlere göre panel yöntemi ile değerlendirilecektir."
     ],
     "hash": "cd17617dcf3dd27afb281f003873dbe311a0bea4d496c0fc9f4bafee13ffb7d7",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1513-tto": {
     "checkedAt": "2026-12-30T06:33:47.808Z",
@@ -40,15 +41,16 @@
       "Genel giderler: Desteklenen faaliyetleri yürütmek amacıyla destek personeli, elektrik, su, ısıtma, bakım-onarım, haberleşme, kira, kırtasiye, sarf malzemesi, mefruşat ve benzeri giderleridir. Projenin dönemsel destek tutarının en fazla yüzde onbeşi oranında genel gider desteği ödenebilir. Proje teşvik ikramiyesi genel gider desteği hesaplanmasında dikkate alınmaz. Genel gider desteği için üst limit tutarı ve oranı çağrı duyurusunda belirtilir. Genel gider desteği bütçeye dahil değildir. Genel giderler karşılığı aktarılan tutarların bu Uygulama Esasları ve ilgili diğer mevzuata uygun olarak harcanmasından kuruluş sorumludur. Genel gider karşılığı olarak yapılan harcamalar için TÜBİTAK’a bilgi ve belge gönderilmez."
     ],
     "hash": "c2b06af2e14aab52b31d32afe623a35e4ec94386a218cd9be00f2d1d81883e11",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1601-2026-gcip": {
     "ok": false,
-    "error": "PDF metni ayrıca doğrulanmalı"
+    "error": "fetch failed"
   },
   "msca-staff-exchanges-2027-tto": {
-    "checkedAt": "2026-12-30T06:33:59.750Z",
+    "checkedAt": "2026-12-30T15:15:23.020Z",
     "sourceUrl": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-staff-exchanges-2027",
     "excerpts": [
       "Eligible staff include researchers at any career stage, as well as administrative, managerial and technical personnel supporting the project’s R&I activities.",
@@ -63,7 +65,7 @@
   },
   "tubitak-1501-2026-2": {
     "ok": false,
-    "error": "HTTP 403"
+    "error": "fetch failed"
   },
   "tubitak-1507-2026-2": {
     "checkedAt": "2026-11-25T12:59:03.173Z",
@@ -75,14 +77,14 @@
     "hash": "c02dba53fc45d3f10d41971fca613ce8d1bcea485cfed7afbdb8b4bdd8a4b648",
     "ok": false,
     "changed": false,
-    "error": "HTTP 403"
+    "error": "fetch failed"
   },
   "tubitak-1711-2026": {
     "ok": false,
-    "error": "HTTP 404"
+    "error": "fetch failed"
   },
   "horizon-hop-on-2026": {
-    "checkedAt": "2026-12-30T06:34:00.357Z",
+    "checkedAt": "2026-12-30T15:15:23.055Z",
     "sourceUrl": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-widening-participation-and-spreading-excellence/hop-facility_en",
     "excerpts": [
       "is a funding programme under Horizon Europe that supports breakthrough deep tech projects with a high degree of scientific and technological ambition and risk.",
@@ -97,7 +99,7 @@
     "changed": false
   },
   "life-circular-2026": {
-    "checkedAt": "2026-12-30T06:34:00.404Z",
+    "checkedAt": "2026-12-30T15:15:23.463Z",
     "sourceUrl": "https://cinea.ec.europa.eu/life-calls-proposals-2026_en",
     "excerpts": [
       "See below the submission deadlines for all Calls for proposals.",
@@ -129,7 +131,7 @@
     "changed": false
   },
   "eic-accelerator-2026": {
-    "checkedAt": "2026-12-30T06:33:45.314Z",
+    "checkedAt": "2026-12-30T15:14:59.282Z",
     "sourceUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
     "excerpts": [
       "is a funding programme under Horizon Europe that offers support to start-ups and SMEs that:",
@@ -175,8 +177,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "43ddf97ed53439e195fa29ccdf1b2b106293546c44f2ccc877242f9a12c63f5e",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eurostars-2026-2": {
     "checkedAt": "2026-12-30T06:33:49.884Z",
@@ -195,8 +198,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "05012b3f291b31485ff597018fed68cdbd31ccb28f4648b9a581d9c09fbcb9a2",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-biotech-2026": {
     "checkedAt": "2026-12-30T06:33:50.073Z",
@@ -215,8 +219,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "a76e8569b21b798370f007bfa08f3c41ab64592cdbda44c2f816617c5639c32b",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-lightweighting-2026": {
     "checkedAt": "2026-12-30T06:33:50.254Z",
@@ -237,8 +242,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "52ae53d3c95097bfa5e65393d5309dbf5310a4d78c51a50233b6d7533258f122",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-disaster-resilience-2026": {
     "checkedAt": "2026-12-30T06:33:50.445Z",
@@ -256,8 +262,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "ecb16dbff09b0adcf58effebff8467dad9687259475acd43eec9d9e6469a4681",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-xecs-quantum-2026": {
     "checkedAt": "2026-12-30T06:33:50.638Z",
@@ -276,8 +283,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "9b840518a21a3279347d92ad18b718f57c73fd83150a41322dfea4a584e530ce",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-xecs-call-6-2026": {
     "checkedAt": "2026-12-30T06:33:50.818Z",
@@ -291,8 +299,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "14016c069affdafcb3a6bc07cfbb8c56375994a492f6342f639c21ed2afa79ef",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-smart-call-10-2026": {
     "checkedAt": "2026-12-30T06:33:51.003Z",
@@ -306,8 +315,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "0254ae1240c2d9a2da45f2b321549629415b8a07f4036a0a056dba22ef1e520e",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1831-continuous": {
     "checkedAt": "2026-12-30T06:33:51.187Z",
@@ -318,8 +328,9 @@
       "Programa sermaye şirketi niteliğindeki tüm KOBİ’ler başvuru yapabilir."
     ],
     "hash": "629118dd5035b98b954edff8502504d3666cb7d2ad38811e361092864d9bcf45",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "sanayi-yesil-donusum-programi-2026": {
     "ok": false,
@@ -343,7 +354,7 @@
     "error": "fetch failed"
   },
   "kosgeb-kobi-dijital-donusum": {
-    "checkedAt": "2026-12-30T06:33:50.123Z",
+    "checkedAt": "2026-12-30T15:15:02.319Z",
     "sourceUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9144/kobi-dijital-donusum-destek-programi",
     "excerpts": [
       "Başvuru Formları ve Diğer Ekler",
@@ -368,7 +379,7 @@
     "changed": false
   },
   "kosgeb-yapay-zeka-kredi-2026": {
-    "checkedAt": "2026-12-30T06:33:51.489Z",
+    "checkedAt": "2026-12-30T15:15:03.412Z",
     "sourceUrl": "https://www.kosgeb.gov.tr/site/tr/genel/detay/9427/kosgebden-teknoloji-girisimlerine-yapay-zek-kredi-programi",
     "excerpts": [
       "Yapay Zek&acirc; Geliştiren ve Kullanan Girişimlere 5 Milyon TL&rsquo;ye Kadar Kredi",
@@ -403,7 +414,7 @@
   },
   "tubitak-1707-2026-2": {
     "ok": false,
-    "error": "HTTP 404"
+    "error": "fetch failed"
   },
   "tubitak-1832-2026-1": {
     "checkedAt": "2026-12-30T06:33:52.110Z",
@@ -423,8 +434,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "3cdd4bb6d8b46ef2ce00d815eb56420228ae8f162d9966c9479c8013d6978089",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-2244-sanayi-doktora-2026": {
     "checkedAt": "2026-12-30T06:33:47.405Z",
@@ -436,8 +448,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "d01fde8bbfcc06a1f892cd2e22a5e039d4ee8396f90b31872fecd73c28f8b5e6",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1832-2026-2": {
     "checkedAt": "2026-12-30T06:33:51.928Z",
@@ -457,11 +470,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "e20ac623f12ce488a0272e27ea9695d27af243173eec1f2229d74913b725948a",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "dut-2026": {
-    "checkedAt": "2026-12-30T06:33:59.670Z",
+    "checkedAt": "2026-12-30T15:15:22.955Z",
     "sourceUrl": "https://dutpartnership.eu/calls/dut-call-2026/",
     "excerpts": [
       "A funding opportunity for transformative urban research and innovation",
@@ -505,7 +519,7 @@
     "changed": false
   },
   "sbep-2026": {
-    "checkedAt": "2026-12-30T06:33:59.374Z",
+    "checkedAt": "2026-12-30T15:15:22.393Z",
     "sourceUrl": "https://bluepartnership.eu/funding-opportunity/sustainable-blue-economy-partnerships-fourth-joint-transnational-call",
     "excerpts": [
       "Brazilian National Council of State Funding Agencies",
@@ -523,7 +537,7 @@
     "changed": false
   },
   "biodivfuture-2026": {
-    "checkedAt": "2026-12-30T06:33:57.968Z",
+    "checkedAt": "2026-12-30T15:15:20.366Z",
     "sourceUrl": "https://www.biodiversa.eu/2026/06/09/2026-2027-joint-call/",
     "excerpts": [
       ". It aims at funding novel, high-quality transnational research with potential for societal and political impact that will significantly improve our understanding of novel ecosystems with",
@@ -549,7 +563,7 @@
     "changed": false
   },
   "forestpathways-2026": {
-    "checkedAt": "2026-12-30T06:33:59.038Z",
+    "checkedAt": "2026-12-30T15:15:21.687Z",
     "sourceUrl": "https://forest-partnership.eu/jointcall2026/",
     "excerpts": [
       "FORESTPathways brings together 36 research funding organisations from 27 countries to support collaborative research and innovation for resilient forests and sustainable forest-based futures",
@@ -584,8 +598,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "90c0fa3e079caa46d0b2e56e3858a9255ade6b3818a20a9ca8228079d7a0251a",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "eureka-turkiye-ispanya-2026": {
     "checkedAt": "2026-12-30T06:33:47.042Z",
@@ -604,11 +619,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "726fd398be3762e21ae3e075e56d64bc0bf99aadb854fc1fb6e7ae3eb472ffc7",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "valleys-open-call-1": {
-    "checkedAt": "2026-12-30T06:33:56.125Z",
+    "checkedAt": "2026-12-30T15:15:17.692Z",
     "sourceUrl": "https://valleysproject.eu/open-call-1/",
     "excerpts": [
       "Competitive cascade funding for organisations across Europe to test and scale innovative valorisation approaches aligned with EU Codes of Practice.",
@@ -623,7 +639,7 @@
     "changed": false
   },
   "systemeu-fstp-2026": {
-    "checkedAt": "2026-12-30T06:33:57.470Z",
+    "checkedAt": "2026-12-30T15:15:19.500Z",
     "sourceUrl": "https://systemeuvalley.eu/open-call-for-fstp/",
     "excerpts": [
       ", including at least one research organisation (RTO, university) and one for-profit company. Maximum funding of",
@@ -646,7 +662,7 @@
     "changed": false
   },
   "eit-urban-mobility-sme-expansion-2027": {
-    "checkedAt": "2026-12-30T06:33:47.791Z",
+    "checkedAt": "2026-12-30T15:15:02.810Z",
     "sourceUrl": "https://www.eiturbanmobility.eu/call-for-proposals/sme-market-expansion-open-call-2027/",
     "excerpts": [
       "The total estimated funding allocated to this Call is €600,000.",
@@ -662,7 +678,7 @@
     "changed": false
   },
   "aenaon-open-call-1": {
-    "checkedAt": "2026-12-30T06:34:01.336Z",
+    "checkedAt": "2026-12-30T15:15:20.949Z",
     "sourceUrl": "https://aenaon-project.eu/info-day-aenaon-project-open-call-round-1/",
     "excerpts": [
       "50% of the eligible sub-project budget",
@@ -706,7 +722,7 @@
     "changed": false
   },
   "eit-urban-mobility-startups-2026-2028": {
-    "checkedAt": "2026-12-30T06:33:47.675Z",
+    "checkedAt": "2026-12-30T15:15:02.585Z",
     "sourceUrl": "https://www.eiturbanmobility.eu/call-for-proposals/financial-support-to-startups-open-call-3/",
     "excerpts": [
       ". The purpose of this document is to invite eligible companies to apply for this financial support. Funding is provided through an open application process with multiple cut offs throughout 2026, 2027 and 2028:",
@@ -726,7 +742,7 @@
     "error": "HTTP 403"
   },
   "eit-urban-mobility-strategic-innovation-cutoff-4": {
-    "checkedAt": "2026-12-30T06:33:47.570Z",
+    "checkedAt": "2026-12-30T15:15:02.363Z",
     "sourceUrl": "https://www.eiturbanmobility.eu/call-for-proposals/strategic-innovation-open-call/",
     "excerpts": [
       "In the future, the Call may also include specific topic scopes to address key market opportunities or urgent market failures that can be addressed through our funding.",
@@ -741,7 +757,7 @@
     "changed": false
   },
   "kosgeb-kuresel-rekabetcilik-2026-1": {
-    "checkedAt": "2026-12-30T06:33:49.445Z",
+    "checkedAt": "2026-12-30T15:15:01.354Z",
     "sourceUrl": "https://www.kosgeb.gov.tr/site/tr/genel/destekdetay/9206/kuresel-rekabetcilik-destek-programi",
     "excerpts": [
       "Başvuru Formları ve Diğer Ekler",
@@ -761,7 +777,7 @@
     "changed": false
   },
   "kosgeb-istihdami-koruma-2026-2": {
-    "checkedAt": "2026-12-30T06:33:49.787Z",
+    "checkedAt": "2026-12-30T15:15:01.842Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/9224/istihdami-koruma-destek-programi",
     "excerpts": [
       "Programa KOBİ ve b&uuml;y&uuml;k işletmeler başvuru yapabilir.",
@@ -796,7 +812,7 @@
     "changed": false
   },
   "eic-accelerator-open-2027": {
-    "checkedAt": "2026-12-30T06:33:45.314Z",
+    "checkedAt": "2026-12-30T15:14:59.282Z",
     "sourceUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
     "excerpts": [
       "is a funding programme under Horizon Europe that offers support to start-ups and SMEs that:",
@@ -821,7 +837,7 @@
     "changed": false
   },
   "eic-step-scaleup-2027": {
-    "checkedAt": "2026-12-30T06:33:45.694Z",
+    "checkedAt": "2026-12-30T15:14:59.888Z",
     "sourceUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en",
     "excerpts": [
       "Catalysing major funding rounds to scale up breakthrough innovations in the fields of digital, deep tech, clean tech & biotech.",
@@ -848,7 +864,7 @@
     "error": "Yeterli koşul metni alınamadı"
   },
   "eic-transition-open-2027": {
-    "checkedAt": "2026-12-30T06:33:45.307Z",
+    "checkedAt": "2026-12-30T15:14:58.658Z",
     "sourceUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-transition_en",
     "excerpts": [
       "Single applicants (SMEs, spin-offs, start-ups, research organisations, universities) with affiliated entities and subcontracting allowed",
@@ -908,8 +924,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "848f8c63cfbfec2dbc33c7c7b8137bbb9209789fa4168435b7e2b43e56b8d5a0",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1833-2026-1": {
     "checkedAt": "2026-12-30T06:33:46.866Z",
@@ -936,11 +953,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "e63e985d88f52de2416b720ef5939e91ad93ffefdbec17d2f9505269dc3f701a",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "kosgeb-sel-taskin-2026": {
-    "checkedAt": "2026-12-30T06:33:47.425Z",
+    "checkedAt": "2026-12-30T15:14:59.774Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-ve-taskin-felaketlerinden-etkilenen-kobilere-faizkr-payi-destegi",
     "excerpts": [
       "KOSGEB, ülkemizin farklı bölgelerinde meydana gelen sel, taşkın vb. felaketlerden etkilenen mikro ve küçük ölçekli işletmelere yönelik Acil Durumlar Desteği kapsamında 1 milyon TL’ye kadar kredi imkânı sunuyor.",
@@ -957,7 +975,7 @@
     "changed": false
   },
   "kosgeb-kapasite-gelistirme-2026-3": {
-    "checkedAt": "2026-12-30T06:33:47.770Z",
+    "checkedAt": "2026-12-30T15:15:00.256Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/detay/9467/kobilerin-buyumesine-guclu-destek-yeni-basvuru-donemi-basladi",
     "excerpts": [
       "KOBİ’lerin Büyümesine Güçlü Destek, Yeni Başvuru Dönemi Başladı! - KOSGEB T.C. Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı",
@@ -978,7 +996,7 @@
     "changed": false
   },
   "kosgeb-is-gelistirme-2026-3": {
-    "checkedAt": "2026-12-30T06:33:46.731Z",
+    "checkedAt": "2026-12-30T15:14:58.844Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/detay/9499/girisimci-destek-programi-yenilendi-girisimcilere-yeni-destek-modeli",
     "excerpts": [
       "olmak &uuml;zere &uuml;&ccedil; temel destek mekanizması sunuluyor. Başvurular, destek t&uuml;r&uuml;ne g&ouml;re s&uuml;rekli veya &ccedil;ağrılı olarak ger&ccedil;ekleştirilebiliyor.",
@@ -1000,7 +1018,7 @@
     "changed": false
   },
   "kosgeb-is-kurma-surekli": {
-    "checkedAt": "2026-12-30T06:33:47.083Z",
+    "checkedAt": "2026-12-30T15:14:59.325Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/destekdetay/1231/girisimci-destek-programi",
     "excerpts": [
       "(*16.12.2024 tarihi ve sonrasında kurulan işletmeler, diğer başvuru koşullarını taşımak kaydıyla, &ldquo;kuruluş tarihinden itibaren 1 yıl i&ccedil;inde başvuru yapma&rdquo; şartı aranmaksızın 31.12.2026 tarihine kadar iş kurma desteğine başvurabilirler.",
@@ -1071,8 +1089,9 @@
       "Projeyi izleyerek değerlendirmek üzere görevlendirilen izleyiciler, değerlendirmesini proje öneri bilgileri ve destek karar yazısı çerçevesinde izleme raporu ve kılavuzunu inceleyerek ve Yürütücü Kuruluşu yerinde ziyaret ederek gerçekleştirmekte, raporunu PRODIS üzerindeki elektronik ortamda kılavuza uygun olarak hazırlayarak Başkanlığımıza iletmektedirler."
     ],
     "hash": "fe56e0ef8bd6f5fea0929886713879325b9bc73de3970a62f7860c8c12f3eec8",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-bigg-2026-2": {
     "checkedAt": "2026-12-30T06:33:46.508Z",
@@ -1088,11 +1107,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "f0800766bdd383403537baa218a2b6edf5ca12eded3c8a9d8acb01366504c948",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "fierce-financing-2026-2": {
-    "checkedAt": "2026-12-30T06:34:06.266Z",
+    "checkedAt": "2026-12-30T15:15:15.652Z",
     "sourceUrl": "https://2nd-financing.project-fierce.eu/",
     "excerpts": [
       "*Applicants must comply with the EU definition of an SME. The key criteria are:",
@@ -1148,11 +1168,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "62e19a5c48dac5fa2f727b96bba6c25227f8c41cc9aa8645715e2f1bac7e1dcc",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "i3float-2026-1": {
-    "checkedAt": "2026-12-30T06:33:54.029Z",
+    "checkedAt": "2026-12-30T15:15:10.389Z",
     "sourceUrl": "https://claner.es/i3float/open-calls/",
     "excerpts": [
       "I3FLOAT will launch two Open Calls, granting up to €60,000 per SME and mobilising a total of €3,000,000 in cascade funding.",
@@ -1206,7 +1227,7 @@
     "error": "Yeterli koşul metni alınamadı"
   },
   "eit-creative-tech-spark-2026": {
-    "checkedAt": "2026-12-30T06:33:53.863Z",
+    "checkedAt": "2026-12-30T15:15:08.890Z",
     "sourceUrl": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/new-ventures-creative-tech-spark-incubation",
     "excerpts": [
       "Selected applicants will participate in an in-person Startup Sprint followed by the Spark Incubation Programme, receiving up to",
@@ -1246,7 +1267,7 @@
     "error": "HTTP 403"
   },
   "dogaka-yesil-donusum-teknik-2026": {
-    "checkedAt": "2026-12-30T06:33:53.002Z",
+    "checkedAt": "2026-12-30T15:15:21.873Z",
     "sourceUrl": "https://www.dogaka.gov.tr/tr/duyuru/2026-yili-yesil-donusum-teknik-destek-programi-ilani/833",
     "excerpts": [
       "uygun başvuru sahipleri olarak belirlenmiştir. Program kapsamında bir başvuru sahibine sağlanacak teknik desteğin Ajansa toplam maliyeti",
@@ -1272,11 +1293,12 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "7461e8b7f9f909b881d927c57d13a9e4189e109236cb32345a1136bb83f93127",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "enhancer-pro-medium-2026": {
-    "checkedAt": "2026-12-30T06:33:47.455Z",
+    "checkedAt": "2026-12-30T15:15:02.169Z",
     "sourceUrl": "https://enhancerpro.com.tr/ortaolcekliisletme-hibe-programi",
     "excerpts": [
       "Orta Ölçekli İşletme Hibe Programı",
@@ -1295,7 +1317,7 @@
     "changed": false
   },
   "enhancer-pro-scale-up-2026": {
-    "checkedAt": "2026-12-30T06:33:47.608Z",
+    "checkedAt": "2026-12-30T15:15:02.431Z",
     "sourceUrl": "https://enhancerpro.com.tr/hizlandirma-hibe-programi",
     "excerpts": [
       "Avrupa Birliği tarafından finanse edilen, Uluslararası Göç Politikaları Geliştirme Merkezi (ICMPD) tarafından, T.C. Sanayi ve Teknoloji Bakanlığı Kalkınma Ajansları Genel Müdürlüğü iş birliğiyle yürütülen ENHANCER PRO Projesi faaliyetleri kapsamında olan &quot;Hızlandırma Hibe Programı&quot;, mevcut mikro ölçekli işletmelerin büyümesini desteklemek, üretim ve hizmet kapasitelerini artırmak ve daha geniş pazarlara erişimlerini sağlamak amacıyla uygulanmaktadır.",
@@ -1337,7 +1359,7 @@
     "error": "HTTP 403"
   },
   "etkb-vap-2026": {
-    "checkedAt": "2026-12-30T06:33:51.228Z",
+    "checkedAt": "2026-12-30T15:15:05.825Z",
     "sourceUrl": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30609",
     "excerpts": [
       "Başvuru sahipleri, şirketlere veya etüt-proje sertifikasına sahip mühendislere hazırlattıkları projelerini ilan edilen başvuru döneminde Başkanlığa sunar.",
@@ -1355,7 +1377,7 @@
     "changed": false
   },
   "karacadag-agyd-2026": {
-    "checkedAt": "2026-12-30T06:33:53.059Z",
+    "checkedAt": "2026-12-30T15:15:07.333Z",
     "sourceUrl": "https://www.karacadag.gov.tr/duyuru/27466/2026-yili-imalat-sektorlerinde-donusum-teknik-destek-programi-basvurulari-basladi/",
     "excerpts": [
       "2026 Yılı İmalat Sektörlerinde Dönüşüm Teknik Destek Programı Başvuruları Başladı",
@@ -1403,7 +1425,7 @@
     "error": "Yeterli koşul metni alınamadı"
   },
   "etkb-eka-2026": {
-    "checkedAt": "2026-12-30T06:33:46.600Z",
+    "checkedAt": "2026-12-30T15:14:59.707Z",
     "sourceUrl": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30623",
     "excerpts": [
       "Enerji Ve Karbon Azaltım (EKA) Destek Programı Başvuruları",
@@ -1416,7 +1438,7 @@
     "changed": false
   },
   "etkb-eps-2026": {
-    "checkedAt": "2026-12-30T06:33:47.906Z",
+    "checkedAt": "2026-12-30T15:15:02.156Z",
     "sourceUrl": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30601",
     "excerpts": [
       "Enerji Performans Sözleşmeleri (Eps) Destek Programı Başvuruları",
@@ -1462,8 +1484,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "e0a373050a8e945cfb784c7599662691e98dcd3d9201dfce4ac4f647b3e7e8ca",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "horizon-remanufacturing-2027": {
     "ok": false,
@@ -1515,7 +1538,7 @@
   },
   "horizon-venture-builders-network-2027": {
     "ok": false,
-    "error": "Yeterli koşul metni alınamadı"
+    "error": "HTTP 404"
   },
   "horizon-critical-raw-materials-network-2027": {
     "ok": false,
@@ -1550,8 +1573,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "201c343772e5ecd3895eb61e4449ad9cdc8bbc0f9865f54d06ad663a048aca6a",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1007-aromatik-poliamid-2026": {
     "checkedAt": "2026-12-30T06:33:45.410Z",
@@ -1565,8 +1589,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "8388aeaf656c7748def9749822f674b74d50dcd5974d24c389886c7947aeaedd",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "tubitak-1007-alternatif-haberlesme-2026": {
     "checkedAt": "2026-12-30T06:33:45.595Z",
@@ -1580,8 +1605,9 @@
       "2523 - TÜBİTAK – Kore Ulusal Araştırma Vakfı (NRF) İkili İşbirliği Programı Başvuru Sonuçları Açıklandı"
     ],
     "hash": "bd04dac95d45822688a040a1dc0074f6e0bf11c6f124de4787fa36d554989f7b",
-    "ok": true,
-    "changed": false
+    "ok": false,
+    "changed": false,
+    "error": "fetch failed"
   },
   "sanayi-hit30-vehicles": {
     "ok": false,
@@ -1596,7 +1622,7 @@
     "error": "Yeterli koşul metni alınamadı"
   },
   "sanayi-tidip-programme": {
-    "checkedAt": "2026-12-30T06:33:52.368Z",
+    "checkedAt": "2026-12-30T15:15:05.467Z",
     "sourceUrl": "https://tidip.sanayi.gov.tr/tr/faq",
     "excerpts": [
       "TIDIP, Türkiye sanayisinin düşük karbonlu dönüşümünü hızlandırmak amacıyla Türkiye Cumhuriyeti Sanayi ve Teknoloji Bakanlığı ile EBRD, IBRD ve IFC tarafından hayata geçirilen ulusal bir platformdur. Politika desteğini, teknik uzmanlığı ve finansman imkânlarını bir araya getirerek karbonsuzlaşma projelerinin geliştirilmesini ve uygun finansman kaynaklarıyla buluşturulmasını destekler.",
@@ -1612,7 +1638,7 @@
     "changed": false
   },
   "kosgeb-yesil-sanayi-2026-01": {
-    "checkedAt": "2026-12-30T06:33:45.769Z",
+    "checkedAt": "2026-12-30T15:14:57.998Z",
     "sourceUrl": "https://kosgeb.gov.tr/site/tr/genel/detay/9508/kosgebden-kobilerin-yesil-donusumune-3-milyar-tllik-destek",
     "excerpts": [
       "Sanayi sekt&ouml;r&uuml;nde faaliyet g&ouml;steren KOBİ&rsquo;lerin yeşil d&ouml;n&uuml;ş&uuml;m yatırımlarını desteklemek, kaynak verimliliğini artırmak ve s&uuml;rd&uuml;r&uuml;lebilir &uuml;retim kapasitelerini geliştirmek amacıyla KOSGEB tarafından y&uuml;r&uuml;t&uuml;len Yeşil Sanayi Destek Programı kapsamında, 3 milyar TL b&uuml;t&ccedil;eli Sanayide Temiz ve D&ouml;ng&uuml;sel Ekonomi Teklif &Ccedil;ağrısı KOBİ&rsquo;lerin başvurusuna sunuluyor.",
@@ -1631,7 +1657,7 @@
   },
   "tubitak-1832-2026-3": {
     "ok": false,
-    "error": "PDF metni ayrıca doğrulanmalı"
+    "error": "fetch failed"
   },
   "ahika-sanayi-verimlilik-2026": {
     "checkedAt": "2026-12-22T01:29:23.736Z",
