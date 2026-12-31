@@ -552,6 +552,42 @@ const hit30Duration = "Yatırımın 2030’a kadar tamamlanması hedeflenir; pro
 const hit30Application = "Yatırım sunumu hit30@sanayi.gov.tr adresine gönderilir. Sunumda şirket ve ortaklık bilgileri, yatırım büyüklüğü, istihdam, kapasite, yerli katkı, harcama kırılımı, pazar ve teknik/mali yeterlilik açıklanır. Olumlu ön değerlendirme belge anlamına gelmez; Cumhurbaşkanı Kararı sonrasında E-TUYS üzerinden teşvik belgesi başvurusu yapılır.";
 
 export const calls: FundingCall[] = [
+  {
+    id:"tkdk-ipard-iii-13",scope:"national",code:"IPARD III · 13 · M7",title:"Çiftlik faaliyetlerinin çeşitlendirilmesi ve iş geliştirme",
+    institution:"Tarım ve Kırsal Kalkınmayı Destekleme Kurumu",institutionShort:"TKDK",status:"upcoming",openDate:"2027-01-12T09:00:00+03:00",deadline:"2027-02-12T18:00:00+03:00",
+    applicants:"81 ilde M7 kapsamındaki uygun işletmeler. Faaliyet, yer ve ölçek şartları alt sektör rehberinden kontrol edilmelidir.",
+    applicantGroups:["Özel sektör"],companyScale:["Alt sektör rehberine göre"],
+    fundingAmount:"Toplam çağrı bütçesi 52 milyon €. M7 kapsamında IPARD I–III boyunca yararlanıcı başına toplam uygun harcama sınırı 500.000 €; bu tutar hibe değildir.",
+    fundingType:"Geri ödemesiz hibe",supportRate:"%60–70",duration:"Yapım işi yoksa en çok 9 ay, varsa 18 ay.",
+    summary:"Yenilenebilir enerji, makine parkları, su ürünleri yetiştiriciliği, zanaat ve katma değerli ürünler ile uygun bitkisel ürün ve arıcılık ürünü işleme yatırımları. Açık alanda bitkisel üretim, arıcılık ve kırsal turizm kapsam dışı.",
+    objectives:["Kırsal faaliyetlerin çeşitlendirilmesi"],eligibleCosts:["Yapım işleri","Makine ve ekipman","Hizmet ve görünürlük alımları"],
+    application:"Çevrimiçi işlemleri 12 Şubat’a kadar bitirin. Dosyayı yatırım ilindeki TKDK koordinatörlüğüne veya irtibat ofisine teslim edin.",
+    followUpStages:[{title:"Dosya teslimi",schedule:"19 Şubat 2027, 18.00 TSİ",access:"Çevrimiçi başvuruyu tamamlayanlar"}],
+    sourceUrl:"https://www.tkdk.gov.tr/Dokuman/ipard-iii-13-basvuru-cagri-ilani-1646",sourceLabel:"TKDK · 13. çağrı ilanı",verifiedAt:"2026-12-31",tags:["IPARD","Yenilenebilir Enerji"],themes:["Yeşil Dönüşüm"],sectors:["Tarım","Gıda","Enerji"]
+  },
+  {
+    id:"tubitak-daad-2531-7",scope:"international",code:"2531 · 7. çağrı",title:"Türkiye–Almanya ortak araştırma projeleri için seyahat desteği",
+    institution:"TÜBİTAK ve DAAD",institutionShort:"TÜBİTAK",status:"open",openDate:"2026-10-01",deadline:"2027-02-01",calendarDateOnly:true,
+    applicantGroups:["Özel sektör","Üniversite / Araştırma","Kamu kurum / kuruluşu"],companyScale:["Ölçek sınırı belirtilmemiş"],
+    applicants:"Türkiye’deki özel sektör, kamu ve yükseköğretim araştırma ekipleri Almanya’daki araştırmacılarla birlikte başvurabilir. Tek taraflı başvuru kabul edilmez.",
+    fundingAmount:"Türkiye ekibi için proje başına en fazla 2.000.000 TL. Temsil ve tanıtım giderleri en çok 85.000 TL.",
+    fundingType:"Seyahat, bursiyer ve temsil giderleri desteği",supportRate:"Çağrı metninde tek bir yüzde belirtilmiyor.",duration:"En çok 24 ay",
+    summary:"Türkiye ve Almanya’daki ekiplerin ortak Ar-Ge projelerinde karşılıklı araştırma ziyaretleri desteklenir.",
+    objectives:["Araştırmacı hareketliliği"],eligibleCosts:["Seyahat","Bursiyer","Temsil ve tanıtma"],
+    application:"Ortak öneriyi her iki ülkenin sistemine sunun. Türkiye tarafında TÜBİTAK PBS kullanılır. E-imza için son gün 8 Şubat 2027’dir.",
+    followUpStages:[{title:"Türkiye · e-imza",schedule:"8 Şubat 2027",access:"TÜBİTAK PBS"}],
+    sourceUrl:"https://tubitak.gov.tr/tr/duyuru/2531-tubitak-daad-almanya-ikili-birligi-seyahat-destek-programi-7-cagrisi-acildi",sourceLabel:"TÜBİTAK · DAAD 7",verifiedAt:"2026-12-31",tags:["Almanya","Seyahat"],sectors:["Sektörler Arası"]
+  },
+  {
+    id:"tubitak-1007-golge",scope:"national",code:"1007 · SAVTAG",title:"Görünmezlik Yeteneği (GÖLGE) — II. aşama",
+    institution:"TÜBİTAK · SAVTAG",institutionShort:"TÜBİTAK",status:"open",openDate:"2026-12-30",openingDateOnly:true,deadline:"2027-03-01T17:00:00+03:00",
+    applicantGroups:["Özel sektör","Üniversite / Araştırma"],companyScale:["Ölçek koşulu belgeye bağlı"],
+    applicants:"Üniversite dışındaki kuruluşlarda Tesis Güvenlik Belgesi, firma personelinde ve yetkili kuryede Kişi Güvenlik Belgesi aranıyor. Diğer şartlar elden alınan belgede.",
+    fundingAmount:"Kamuya açık duyuruda belirtilmemiş.",fundingType:"1007 kamu Ar-Ge projesi",duration:"En fazla 24 ay",
+    summary:"Hizmete özel çağrı. 30 Aralık, belgelerin elden alınmaya başladığı tarihtir. Başvurular doğrudan ikinci aşamada kabul edilir.",
+    objectives:[],eligibleCosts:[],application:"SAVTAG çağrı belgesi teslim tutanağı ile dokümanları elden alın. Başvuru koşullarını teslim edilen metinden teyit edin.",
+    sourceUrl:"https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi",sourceLabel:"TÜBİTAK · GÖLGE",verifiedAt:"2026-12-31",tags:["SAVTAG"],sectors:["Savunma Sanayii"]
+  },
   ...[
     {"id":"ep-jtc-2027","code":"EP PerMed · CGT4PM","title":"Kişiselleştirilmiş Tıp Avrupa Ortaklığı 2027 Yılı Çağrısı","openDate":"2026-11-04","deadline":"2027-01-20T16:00:00+03:00","local":"27 Ocak 2027 · 23.59 TSİ (onay ve e-imza)","next":"25 Mayıs 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi","limit":200},
     {"id":"eup-jtc-2027","code":"EUP OHAMR","title":"EUP OHAMR 2027 Yılı Ortak Uluslararası Çağrısı","openDate":"2026-11-18","deadline":"2027-02-01T15:00:00+03:00","local":"9 Şubat 2027 onay, 11 Şubat 2027 e-imza · 23.59 TSİ","next":"23 Haziran 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/eup-ohamr-2027-yili-ortak-uluslararasi-cagrisi-acildi","limit":200},

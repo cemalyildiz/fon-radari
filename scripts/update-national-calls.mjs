@@ -29,9 +29,23 @@ const clean = value => value.replace(/<[^>]*>/g, ' ').replace(/&#(x[0-9a-f]+|\d+
 const reviewed = new Set(calls.flatMap(c => [c.sourceUrl, c.calendarSourceUrl]).filter(Boolean).map(nationalAnnouncementKey));
 const records = new Map(previous.calls.filter(c => !reviewed.has(nationalAnnouncementKey(c.sourceUrl)) && isNationalFundingCandidate(c.title, c.sourceUrl)).map(c => [nationalAnnouncementKey(c.sourceUrl), c]));
 const state = { ...previous.sources };
+const supplement=process.argv.includes('--supplement');
+const backupNames=new Set(['TKDK','TKDK çağrı ilanları','Ticaret Bakanlığı']);
+const backupPath='public/supplement.json';
+const backup=await readFile(backupPath,'utf8').then(JSON.parse).catch(e=>{if(e.code==='ENOENT')return {};throw e});
+if(!supplement)for(const [name,entry] of Object.entries(backup)){
+  if(!backupNames.has(name))continue;
+  for(const c of entry.calls){
+    const key=nationalAnnouncementKey(c.sourceUrl);
+    if(!reviewed.has(key)&&isNationalFundingCandidate(c.title,c.sourceUrl)&&(!records.has(key)||records.get(key).sourceCheckedAt<c.sourceCheckedAt))records.set(key,c);
+  }
+}
+for(const [key,row] of records){
+  if(row.sourceUrl.startsWith('https://arge.ssb.gov.tr/') && key.startsWith('https://www.ssb.gov.tr/duyuru/'))records.set(key,{...row,sourceUrl:key});
+}
 let calendars = previous.calendars ?? [];
 let mentoring1831 = {ok:false, listed:false, checkedAt:now};
-try {
+if(!supplement)try {
   const response = await fetch(calendarIndex, {signal: AbortSignal.timeout(20000)});
   if (!response.ok || response.url !== calendarIndex) throw new Error(`Takvim sayfası okunamadı (${response.status})`);
   const html = await response.text();
@@ -62,6 +76,8 @@ try {
   console.warn(`TÜBİTAK takvimi: ${error.message}`);
 }
 for (const [institution, url] of sources) {
+  if(supplement&&!backupNames.has(institution))continue;
+  const scanned=new Set();
   try {
     const isEnver = institution === 'ETKB · Enerji Verimliliği';
     const isEnergyArchive = url === energyArchivePages[0];
@@ -108,17 +124,29 @@ for (const [institution, url] of sources) {
       if (institution === 'Karacadağ Kalkınma Ajansı' && found >= 25) break;
       found++;
       const key = nationalAnnouncementKey(sourceUrl);
+      scanned.add(key);
       if (reviewed.has(key)) continue;
       const old = records.get(key);
       const issuer = institution.startsWith('TKDK') ? 'TKDK' : institution;
       records.set(key, { ...old, id: old?.id ?? `national-auto-${createHash('sha256').update(key).digest('hex').slice(0,16)}`, scope: 'national', code: 'Resmî duyuru', title, institution: issuer, institutionShort: issuer, status: 'unknown', openDate: '', recordType: 'program', verification: 'metadata', sourceCheckedAt: now, verifiedAt: '', applicants: 'Resmî çağrı metninden doğrulanmalı', companyScale: [], fundingAmount: 'Resmî çağrı metninden doğrulanmalı', fundingType: 'Doğrulanmalı', summary: 'Resmî kurum sayfasında otomatik keşfedilen duyuru. Başvuru takvimi, uygunluk ve destek koşulları kaynak metinden kontrol edilmelidir.', objectives: [], eligibleCosts: [], application: 'Kaynak bağlantısından güncel çağrı metnini inceleyin.', sourceUrl, sourceLabel: 'Resmî kurum duyurusu', tags: ['Otomatik keşif'], notice: 'Duyurunun bulunması başvurunun açık olduğu anlamına gelmez.' });
     }
     if (!found && !isEnergyArchive) throw new Error('Uygun duyuru bağlantısı bulunamadı; sayfa yapısı kontrol edilmeli');
+    if(supplement){
+      const rows=[...scanned].map(k=>records.get(k)).filter(Boolean);
+      const prior=backup[institution];
+      const identity=list=>list.map(c=>[c.sourceUrl,c.title]);
+      if(!prior || JSON.stringify(identity(rows))!==JSON.stringify(identity(prior.calls)) || Date.parse(now)-Date.parse(prior.checkedAt)>8*3600000)
+        backup[institution]={checkedAt:now,found,calls:rows};
+      console.log(institution,found);
+      continue;
+    }
     state[institution] = failedPages
       ? {...state[institution], url, attemptedAt: now, ok: false, found, error: `${failedPages} arşiv sayfası okunamadı`}
       : { url, checkedAt: now, attemptedAt: now, ok: true, found };
   } catch (error) {
+    if(supplement){console.warn(institution,error.message);process.exitCode=1;continue}
     state[institution] = { ...state[institution], url, attemptedAt: now, ok: false, error: error.cause?.code??error.message };
+    if(backup[institution])state[institution].backupCheckedAt=backup[institution].checkedAt;
     console.warn(`${institution}: ${error.message}`);
   }
 }
@@ -134,4 +162,5 @@ async function fetchTkdk(url){
   }
   throw Error(failures.join('; '));
 }
-await writeFile(path, JSON.stringify({ attemptedAt: now, sources: state, calls: [...records.values()], calendars, mentoring1831 }, null, 2) + '\n');
+if(supplement)await writeFile(backupPath,JSON.stringify(backup,null,2)+'\n');
+else await writeFile(path, JSON.stringify({ attemptedAt: now, sources: state, calls: [...records.values()], calendars, mentoring1831 }, null, 2) + '\n');

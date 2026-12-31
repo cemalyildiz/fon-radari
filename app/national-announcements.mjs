@@ -13,6 +13,13 @@ const etkbMirrors = new Map([["1109", "30601"], ["1114", "30609"], ["1125", "306
 // Reviewed KOSGEB news and programme pages describe the same specific 2026 rounds.
 const kosgebReviewedAliases = new Map([["9476", "9206"], ["9206", "9206"], ["9471", "9224"], ["9473", "9224"], ["9224", "9224"]]);
 export function nationalAnnouncementKey(url) {
+  const legacy = /^https:\/\/arge\.ssb\.gov\.tr\/HaberDuyuru(?:\/Sayfalar\/default\.aspx)?\?q=(\d+)$/.exec(url);
+  const replacements = new Map([
+    ["6402","fotonik-entegre-devre-teknolojileri-saga-cagrisi-Zp2zmo"],
+    ["6215","kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-aKOByq"],
+    ["5637","kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-C5o8ln"],
+  ]);
+  if(legacy && replacements.has(legacy[1]))return "https://www.ssb.gov.tr/duyuru/"+replacements.get(legacy[1]);
   try {
     const parsed = new URL(url);
     if (parsed.protocol !== "https:" || parsed.username || parsed.password || parsed.port) return url;

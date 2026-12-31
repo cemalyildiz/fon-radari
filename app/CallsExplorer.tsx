@@ -334,11 +334,12 @@ export default function CallsExplorer({ calls, sources, watch }: Props) {
             <a href={name === "ETKB · Enerji Verimliliği" ? "https://enerjiverimliligi.enerji.gov.tr/" : s.url}>{name} ↗</a>
             <small className={s.ok ? "" : "source-error"}>{s.ok ? "Tarama başarılı" : "Son tarama başarısız"}</small>
             <small>{s.checkedAt ? `Son başarılı kontrol: ${formatDate(s.checkedAt, true)} TSİ` : "Başarılı kontrol kaydı yok"}</small>
+            {!s.ok && "backupCheckedAt" in s && typeof s.backupCheckedAt==="string" && <small>Son başarılı yedek tarama: {formatDate(s.backupCheckedAt,true)} TSİ</small>}
           </li>)}</ul></details>
         <details className="source-directory"><summary>Duyuru inceleme listesi ({watch.queue.length})</summary>
           <p>Bu liste açık çağrı listesi değildir. Değişiklikler, sonuç ilanları ve başvuru durumu henüz kanıtlanmamış duyurular burada ayrılır.</p>
           {watch.alerts.map(a=><p className="source-error" key={a}>{a}</p>)}
-          <ul>{watch.queue.map(q=><li key={q.url}><a href={q.url}>{q.title} ↗</a><small>{q.kind} · {q.action}</small></li>)}</ul>
+          <ul>{watch.queue.map(q=><li key={q.url}>{q.kind==="Erişilemiyor" ? <div>{q.title} · <a href="https://www.ssb.gov.tr/duyurular">SSB duyuru dizini ↗</a></div> : <a href={q.url}>{q.title} ↗</a>}<small>{q.kind} · {q.action}</small></li>)}</ul>
         </details>
       </section>
 
