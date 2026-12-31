@@ -1,4 +1,13 @@
 {
+  "ira-sme-39": {
+    "evidenceUrl":"https://tubitak.gov.tr/sites/default/files/2026-12/IRASME_Ulusal_Kurallar_Dokumani.pdf",
+    "additionalEvidence":["https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi"],
+    "verifiedFields":["deadline","applicants","companyScale","fundingAmount","supportRate","duration","application","followUpStages"],
+    "reviewedVersions":{
+      "https://tubitak.gov.tr/sites/default/files/2026-12/IRASME_Ulusal_Kurallar_Dokumani.pdf":{"hash":"630b01bb641676677bc2551a990edb4ff4fd531f05a75fcd4453442e6282cdce","documentHash":null},
+      "https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi":{"hash":"2f397ecdc7baece4c421e251ac234e856a6c2c170c97e0fe12a0f0eaf0d2654a","documentHash":"daae191e84533466d42abfde9beeeded2dc2e34d2b12079f58a20d9ad897bef8"}
+    }
+  },
   "tubitak-1832-2026-3": {"verifiedAt":"2026-12-15","preDeadline":"2027-01-07","deadline":"2027-01-11","reviewedVersions":{"https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf":{"hash":"860aa379ce65536e81bbe02f6b5fa616b06233abb6f4d9369c7f8665a3a4f5fd","documentHash":null}},"evidenceUrl":"https://tubitak.gov.tr/sites/default/files/2026-11/1832_2026_3_Cagri_Duyurusu.pdf","verifiedFields":["openDate","deadline","applicants","fundingAmount","fundingType","supportRate","companyScale","application","duration","preDeadline"]},
   "ahika-sanayi-verimlilik-2026": {"evidenceUrl":"https://www.ahika.gov.tr/destekler/ahika-acik-destek-programlari/2026-yili-sanayide-verimlilik-kalite-ve-kurumsallasma-teknik-destek-programi/","verifiedFields":["openDate","deadline","applicants","fundingAmount","fundingType","supportRate","companyScale","application"]},
   "sanayi-hit30-vehicles": {

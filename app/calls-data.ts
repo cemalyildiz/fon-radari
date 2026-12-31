@@ -553,6 +553,18 @@ const hit30Application = "Yatırım sunumu hit30@sanayi.gov.tr adresine gönderi
 
 export const calls: FundingCall[] = [
   {
+    id:"ira-sme-39",scope:"international",code:"IRA-SME 39 · TÜBİTAK 1071",title:"IRA-SME 39 — KOBİ’ler için uluslararası Ar-Ge iş birliği",
+    institution:"TÜBİTAK · IRA-SME",institutionShort:"TÜBİTAK",status:"open",openDate:"2026-12-21",openingDateOnly:true,calendarDateOnly:true,deadline:"2027-03-31",
+    followUpStages:[{title:"Ulusal başvuru",schedule:"7 Nisan 2027, 23.59 TSİ",access:"TÜBİTAK UIDB-PBS"},{title:"E-imza",schedule:"14 Nisan 2027, 23.59 TSİ",access:"Ulusal başvurunun elektronik imzası"}],
+    applicantGroups:["Özel sektör","Üniversite / Araştırma","Kamu kurum / kuruluşu"],companyScale:["KOBİ","Büyük Ölçek"],
+    applicants:"Türkiye’den en az bir KOBİ zorunlu. Bu koşulla Türkiye’de yerleşik, katma değer yaratan ve ticaret sicili bulunan sermaye şirketleri, üniversiteler, araştırma altyapıları, eğitim ve araştırma hastaneleri ve kamu kurumları ortak olabilir.",
+    summary:"En az iki katılımcı ülkeden KOBİ ortaklığıyla Ar-Ge. 21 Aralık TÜBİTAK duyuru tarihidir; uluslararası başvurunun ilk kabul günü ayrıca teyit edilmedi.",
+    fundingAmount:"PTİ ve kurum hissesi hariç proje toplamı en fazla 325.000 €. Yürütücü başına özel kuruluşlarda 325.000 €, kamu ve akademik kuruluşlarda 100.000 € sınırı uygulanır.",
+    fundingType:"TÜBİTAK 1071 proje desteği",supportRate:"KOBİ %75, büyük şirket %60, uygun kamu ve akademik kuruluşlar %100.",duration:"En fazla 36 ay",
+    objectives:["Uluslararası ortak araştırma ve yenilik geliştirmek"],eligibleCosts:[],application:"Önce IRA-SME üzerinden ortak öneri, ardından UIDB-PBS üzerinden ulusal başvuru ve e-imza.",
+    sourceUrl:"https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi",sourceLabel:"TÜBİTAK · 39. çağrı",verifiedAt:"2026-12-31",tags:["KOBİ","Ar-Ge"],themes:["Ar-Ge ve Yenilik"],sectors:["Sektörler Arası"]
+  },
+  {
     "scope": "national",
     "status": "open",
     "applicantGroups": [
