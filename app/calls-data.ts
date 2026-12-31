@@ -552,6 +552,23 @@ const hit30Duration = "Yatırımın 2030’a kadar tamamlanması hedeflenir; pro
 const hit30Application = "Yatırım sunumu hit30@sanayi.gov.tr adresine gönderilir. Sunumda şirket ve ortaklık bilgileri, yatırım büyüklüğü, istihdam, kapasite, yerli katkı, harcama kırılımı, pazar ve teknik/mali yeterlilik açıklanır. Olumlu ön değerlendirme belge anlamına gelmez; Cumhurbaşkanı Kararı sonrasında E-TUYS üzerinden teşvik belgesi başvurusu yapılır.";
 
 export const calls: FundingCall[] = [
+  ...[
+    {"id":"ep-jtc-2027","code":"EP PerMed · CGT4PM","title":"Kişiselleştirilmiş Tıp Avrupa Ortaklığı 2027 Yılı Çağrısı","openDate":"2026-11-04","deadline":"2027-01-20T16:00:00+03:00","local":"27 Ocak 2027 · 23.59 TSİ (onay ve e-imza)","next":"25 Mayıs 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/kisisellestirilmis-tip-avrupa-ortakligi-2027-yili-cagrisi-acildi","limit":200},
+    {"id":"eup-jtc-2027","code":"EUP OHAMR","title":"EUP OHAMR 2027 Yılı Ortak Uluslararası Çağrısı","openDate":"2026-11-18","deadline":"2027-02-01T15:00:00+03:00","local":"9 Şubat 2027 onay, 11 Şubat 2027 e-imza · 23.59 TSİ","next":"23 Haziran 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/eup-ohamr-2027-yili-ortak-uluslararasi-cagrisi-acildi","limit":200},
+    {"id":"futurefoods-jtc-2027","code":"FutureFoodS","title":"FutureFoodS 2026 Uluslararası Ortak Çağrısı","openDate":"2026-11-03","deadline":"2027-01-13T15:00:00+03:00","local":"22 Ocak 2027 onay, 29 Ocak 2027 e-imza · 23.59 TSİ","next":"30 Haziran 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/futurefoods-2026-uluslararasi-ortak-cagrisi-acildi","limit":200},
+    {"id":"era4health-jtc-2027","code":"ERA4Health · NanoDiagNCD","title":"ERA4Health Ortaklığı 2027 Yılı NanoDiagNCD Çağrısı","openDate":"2026-11-17","deadline":"2027-01-19T14:00:00+03:00","local":"Duyuruda 26, ulusal belgede 27 Ocak 2027 belirtiliyor. Onay ve e-imza için TÜBİTAK’tan teyit alın.","next":"","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/era4health-ortakligi-2027-yili-nanodiagncd-cagrisi-acildi","limit":200},
+    {"id":"erdera-jtc-2027","code":"ERDERA","title":"ERDERA 2027 Uluslararası Ortak Çağrısı","openDate":"2026-12-01","deadline":"2027-02-01T16:00:00+03:00","local":"8 Şubat 2027 onay, 12 Şubat 2027 e-imza · 23.59 TSİ","next":"24 Haziran 2027","sourceUrl":"https://tubitak.gov.tr/tr/duyuru/erdera-2027-uluslararasi-ortak-cagrisi-acildi","limit":230},
+  ].map(({local,next,limit,...r}):FundingCall=>({
+    ...r,scope:"international",status:"open",openingDateOnly:true,institution:"TÜBİTAK · 1071 / "+r.code,institutionShort:"TÜBİTAK",sectors:r.code==="FutureFoodS"?["Tarım","Gıda"]:["Sağlık"],
+    applicantGroups:["Özel sektör","Üniversite / Araştırma","Kamu kurum / kuruluşu"],companyScale:["KOBİ","Büyük Ölçek"],
+    applicants:"Türkiye’de yerleşik, ticaret sicil belgeli sermaye şirketleri ile uygun yükseköğretim, kamu ve araştırma kuruluşları. Uluslararası konsorsiyum ve konu koşulları ayrıca sağlanmalı.",
+    summary:r.code+" kapsamında uluslararası ortak Ar-Ge projeleri. Karttaki tarih uluslararası ön öneri içindir.",
+    fundingAmount:"Türkiye’den istenebilecek katkı proje başına ve özel kuruluş başına en fazla "+limit+".000 €. Kamu ve akademik yürütücü başına 100.000 €. PTİ ve kurum hissesi hariç.",
+    fundingType:"TÜBİTAK 1071 proje desteği",supportRate:"KOBİ %75, büyük şirket %60.",duration:"En fazla 36 ay",
+    followUpStages:[{title:"Türkiye başvurusu",schedule:local,access:"TÜBİTAK UIDB-PBS"},...(next?[{title:"Uluslararası tam öneri",schedule:next,access:"Sadece ikinci aşamaya davet edilenler"}]:[])],
+    application:"Koordinatör uluslararası öneriyi sunar. Türkiye’deki ortaklar ayrıca UIDB-PBS başvurusu ve e-imza işlemlerini tamamlar.",
+    applicationLinks:[{label:"Ulusal başvuru",url:"https://uidb-pbs.tubitak.gov.tr/"}],objectives:[],eligibleCosts:[],sourceLabel:"TÜBİTAK · "+r.code,verifiedAt:"2026-12-31",tags:[r.code,"Ar-Ge"],themes:["Ar-Ge ve Yenilik"]
+  })),
   {
     id:"kosgeb-sel-2026",scope:"national",code:"KOSGEB · Acil Durumlar",title:"Sel ve taşkından etkilenen işletmelere faiz ve kâr payı desteği",
     institution:"KOSGEB",institutionShort:"KOSGEB",status:"open",openDate:"2026-12-07",deadline:"2027-01-29",calendarDateOnly:true,
