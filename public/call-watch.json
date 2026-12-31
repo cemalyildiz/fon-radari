@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-31T11:08:51.905Z",
+  "checkedAt": "2026-12-31T11:16:39.480Z",
   "sources": {
     "TÜBİTAK": {
       "url": "https://tubitak.gov.tr/tr/duyuru",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 11,
       "failures": 0
     },
     "KOSGEB": {
       "url": "https://kosgeb.gov.tr/site/tr/genel/liste/4/haber",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 8,
       "failures": 0
@@ -20,32 +20,33 @@
     "Ticaret Bakanlığı": {
       "url": "https://ticaret.gov.tr/duyurular",
       "checkedAt": "2026-12-31T02:44:33.479Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": false,
       "found": 1,
-      "error": "UND_ERR_CONNECT_TIMEOUT",
-      "failures": 2
+      "error": "EAI_AGAIN",
+      "backupCheckedAt": "2026-12-31T11:12:22.472Z",
+      "failures": 3
     },
     "HIT-30": {
       "url": "https://hit30.sanayi.gov.tr/cagrilar",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 2,
       "failures": 0
     },
     "SSB": {
       "url": "https://www.ssb.gov.tr/duyurular",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 14,
       "failures": 0
     },
     "TÜBİTAK çağrı takvimi": {
       "url": "https://tubitak.gov.tr/tr/acik-cagrilar",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 1,
       "unmatched": 0,
@@ -53,8 +54,8 @@
     },
     "DOĞAKA": {
       "url": "https://www.dogaka.gov.tr/duyurular",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 4,
       "failures": 0
@@ -62,113 +63,98 @@
     "TKDK": {
       "url": "https://www.tkdk.gov.tr/",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": false,
       "found": 6,
       "error": "www.tkdk.gov.tr: UND_ERR_CONNECT_TIMEOUT; tkdk.gov.tr: UND_ERR_CONNECT_TIMEOUT",
-      "failures": 74
+      "backupCheckedAt": "2026-12-31T11:12:22.472Z",
+      "failures": 75
     },
     "TKDK çağrı ilanları": {
       "url": "https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv",
       "checkedAt": "2026-12-09T05:48:50.989Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": false,
       "found": 1,
       "error": "www.tkdk.gov.tr: UND_ERR_CONNECT_TIMEOUT; tkdk.gov.tr: UND_ERR_CONNECT_TIMEOUT",
-      "failures": 74
+      "backupCheckedAt": "2026-12-31T11:12:22.472Z",
+      "failures": 75
     },
     "Karacadağ Kalkınma Ajansı": {
       "url": "https://www.karacadag.gov.tr/duyurular/1/duyurular/",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 25,
       "failures": 0
     },
     "ETKB · Enerji Verimliliği": {
       "url": "https://enerjiverimliligi.enerji.gov.tr/Home/GetirDuyurularGuncel",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 3,
       "failures": 0
     },
     "ETKB · Bakanlık Duyuru Arşivi": {
       "url": "https://duyuru.enerji.gov.tr/medya-duyurular-liste",
-      "checkedAt": "2026-12-31T11:07:36.025Z",
-      "attemptedAt": "2026-12-31T11:07:36.025Z",
+      "checkedAt": "2026-12-31T11:15:21.781Z",
+      "attemptedAt": "2026-12-31T11:15:21.781Z",
       "ok": true,
       "found": 2,
       "failures": 0
     },
     "AB Funding & Tenders": {
       "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
-      "checkedAt": "2026-12-31T11:04:55.704Z",
-      "attemptedAt": "2026-12-31T11:04:55.704Z",
+      "checkedAt": "2026-12-31T11:14:30.552Z",
+      "attemptedAt": "2026-12-31T11:14:30.552Z",
       "ok": true,
       "found": 1106,
       "failures": 0
     },
     "TÜBİTAK 1831": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1831-yesil-inovasyon-teknoloji-mentorluk-cagrisi",
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "attemptedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "attemptedAt": "2026-12-31T11:16:39.480Z",
       "ok": true,
       "documentHash": "e1a0769ccfefab704ceb1487a65da470f1ee7318a58a2ee2c949bd081200f7bf",
       "documentUrl": "https://tubitak.gov.tr/sites/default/files/2025-05/1831_2024-1_Cagri_Duyurusu15052025_tarihli_guncelleme.pdf",
       "failures": 0
     },
-    "TÜBİTAK 1501": {
-      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "attemptedAt": "2026-12-31T11:08:51.905Z",
+    "TÜBİTAK 1507": {
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "attemptedAt": "2026-12-31T11:16:39.480Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
-    "TÜBİTAK 1507": {
-      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1507-tubitak-kobi-ar-ge-baslangic-destek-programi",
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "attemptedAt": "2026-12-31T11:08:51.905Z",
+    "TÜBİTAK 1501": {
+      "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1501-tubitak-sanayi-ar-ge-projeleri-destekleme-programi",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "attemptedAt": "2026-12-31T11:16:39.480Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1707": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-cagrisi",
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "attemptedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "attemptedAt": "2026-12-31T11:16:39.480Z",
       "ok": true,
       "found": 1,
       "failures": 0
     },
     "TÜBİTAK 1832": {
       "url": "https://tubitak.gov.tr/tr/destekler/sanayi/ulusal-destek-programlari/1832-sanayide-yesil-donusum-cagrisi",
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "attemptedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "attemptedAt": "2026-12-31T11:16:39.480Z",
       "ok": true,
       "found": 1,
       "failures": 0
     }
   },
   "rounds": {
-    "1501-2026-2": {
-      "key": "1501-2026-2",
-      "title": "1501-Sanayi Ar-Ge Destek Programı 2026 yılı 2. Çağrı Dokümanı",
-      "url": "https://tubitak.gov.tr/sites/default/files/2026-07/1501_Sanayi_Ar-Ge_Destek_Programi_2026-2_Proje_Cagri_Metni_13.07.2026_v2.pdf",
-      "openDate": "2026-07-20",
-      "deadline": "2026-10-26T23:59:00+03:00",
-      "preDeadline": "2026-10-22T23:59:00+03:00",
-      "applicants": "KOBİ niteliğinde sermaye şirketleri; dönem belgesindeki ek koşullar geçerlidir.",
-      "companyScale": [
-        "KOBİ"
-      ],
-      "checkedAt": "2026-12-31T11:08:51.905Z",
-      "hash": "10f733d7f6a2d0f8e728c63bdc119392f4373693e0c900fb42110c5cde704563",
-      "conditionsHash": "55e012b687a59e47fdf9bb1e360a7730e9c09d52c10d7145ca109d902b528d7a",
-      "noticeUrls": [],
-      "changes": []
-    },
     "1507-2026-2": {
       "key": "1507-2026-2",
       "title": "1507-KOBİ Ar-Ge Başlangıç Destek Programı 2026 yılı 2. Çağrı Dokümanı",
@@ -180,12 +166,29 @@
       "companyScale": [
         "KOBİ"
       ],
-      "checkedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
       "hash": "52ef3b8537b140c27d1a16937fa6187943fcd137a2c917afbfa491ebe73a989a",
       "conditionsHash": "5c369c3ba16729eeed06bc8a391b3d1c891b6c2404f4c6f88555770be4453d65",
       "noticeUrls": [
         "https://tubitak.gov.tr/tr/duyuru/1507-kobi-ar-ge-baslangic-destek-programi-ve-1707-siparise-dayali-ar-ge-projeleri-icin-kobi-destekleme-programi-2026-yili-cagrilarinin-suresi-uzatildi"
       ],
+      "changes": []
+    },
+    "1501-2026-2": {
+      "key": "1501-2026-2",
+      "title": "1501-Sanayi Ar-Ge Destek Programı 2026 yılı 2. Çağrı Dokümanı",
+      "url": "https://tubitak.gov.tr/sites/default/files/2026-07/1501_Sanayi_Ar-Ge_Destek_Programi_2026-2_Proje_Cagri_Metni_13.07.2026_v2.pdf",
+      "openDate": "2026-07-20",
+      "deadline": "2026-10-26T23:59:00+03:00",
+      "preDeadline": "2026-10-22T23:59:00+03:00",
+      "applicants": "KOBİ niteliğinde sermaye şirketleri; dönem belgesindeki ek koşullar geçerlidir.",
+      "companyScale": [
+        "KOBİ"
+      ],
+      "checkedAt": "2026-12-31T11:16:39.480Z",
+      "hash": "10f733d7f6a2d0f8e728c63bdc119392f4373693e0c900fb42110c5cde704563",
+      "conditionsHash": "55e012b687a59e47fdf9bb1e360a7730e9c09d52c10d7145ca109d902b528d7a",
+      "noticeUrls": [],
       "changes": []
     },
     "1707-2026-3": {
@@ -200,7 +203,7 @@
         "KOBİ",
         "Büyük Ölçek"
       ],
-      "checkedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
       "hash": "d060290ab4f94424e413998e1bb9594790c0daaa317d1040a39efbd2bb60fd53",
       "conditionsHash": "3107f1d200cf199bfbb100dc3cb9aa3f09ddd2d976c400e8666958a8236402e4",
       "noticeUrls": [
@@ -220,7 +223,7 @@
         "KOBİ",
         "Büyük Ölçek"
       ],
-      "checkedAt": "2026-12-31T11:08:51.905Z",
+      "checkedAt": "2026-12-31T11:16:39.480Z",
       "hash": "860aa379ce65536e81bbe02f6b5fa616b06233abb6f4d9369c7f8665a3a4f5fd",
       "conditionsHash": "16d7bce9ecf4c538e55b26ff2b06d83c4a0507ab7f7daf556450fb4c120f2656",
       "noticeUrls": [],
@@ -253,22 +256,13 @@
       "action": "Burs, eğitim veya bireysel program; firma çağrısı değil"
     },
     {
-      "title": "2531 – TÜBİTAK & DAAD (Almanya) İkili İş Birliği Seyahat Destek Programı 7. Çağrısı Açıldı",
-      "url": "https://tubitak.gov.tr/tr/duyuru/2531-tubitak-daad-almanya-ikili-birligi-seyahat-destek-programi-7-cagrisi-acildi",
-      "institution": "TÜBİTAK",
-      "kind": "Yeni çağrı adayı",
-      "linked": [],
-      "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Resmî koşullar incelenmeli"
-    },
-    {
       "title": "BiodivERsA+ 2026 Yılı “Yeni Ekosistemler: Biyoçeşitlilik, Sosyo-Ekolojik Sonuçlar ve Gelecekteki Seyirler – BiodivFuture” Başlıklı Çağrısı Açıldı",
       "url": "https://tubitak.gov.tr/tr/duyuru/biodiversa-2026-yili-yeni-ekosistemler-biyocesitlilik-sosyo-ekolojik-sonuclar-ve-gelecekteki-seyirler-biodivfuture-baslikli-cagrisi-acildi",
       "institution": "TÜBİTAK",
-      "kind": "Yeni çağrı adayı",
+      "kind": "İncelendi",
       "linked": [],
       "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Resmî koşullar incelenmeli"
+      "action": "Yeni başvuru 10 Kasım 2026’da kapandı. 16 Nisan 2027 yalnızca ikinci aşamadır."
     },
     {
       "title": "2209-A Üniversite Öğrencileri Araştırma Projeleri Destekleme Programı ve 2209-B Üniversite Öğrencileri Sanayiye Yönelik Araştırma Projeleri Desteği Programı 2026 Yılı Çağrıları Açıldı",
@@ -316,31 +310,31 @@
       "action": "SAGA genel dizini; ayrı çağrı değil"
     },
     {
-      "title": "Fotonik Entegre Devre Teknolojileri SAGA Çağrısı",
-      "url": "https://arge.ssb.gov.tr/HaberDuyuru?q=6402",
+      "title": "09.01.2026 Fotonik Entegre Devre Teknolojileri Saga Çağrısı",
+      "url": "https://www.ssb.gov.tr/duyuru/fotonik-entegre-devre-teknolojileri-saga-cagrisi-Zp2zmo",
       "institution": "SSB",
-      "kind": "Erişilemiyor",
+      "kind": "İnceleme gerekli",
       "linked": [],
-      "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Eski SSB bağlantısı 404 döndü. Güncel kurum dizininden kontrol edilmeli."
+      "firstSeen": "2026-12-31T11:08:51.905Z",
+      "action": "Resmî koşullar incelenmeli"
     },
     {
-      "title": "Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ARI) SAGA Çağrısı Süre Uzatımı",
-      "url": "https://arge.ssb.gov.tr/HaberDuyuru?q=6215",
+      "title": "30.09.2025 Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ari) Saga Çağrısı Süre Uzatımı",
+      "url": "https://www.ssb.gov.tr/duyuru/kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-aKOByq",
       "institution": "SSB",
-      "kind": "Erişilemiyor",
+      "kind": "Değişiklik",
       "linked": [],
-      "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Eski SSB bağlantısı 404 döndü. Güncel kurum dizininden kontrol edilmeli."
+      "firstSeen": "2026-12-31T11:08:51.905Z",
+      "action": "Resmî koşullar incelenmeli"
     },
     {
-      "title": "Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ARI) SAGA Çağrısı Başvuruları Başladı",
-      "url": "https://arge.ssb.gov.tr/HaberDuyuru?q=5637",
+      "title": "04.07.2025 Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ari) Saga Çağrısı",
+      "url": "https://www.ssb.gov.tr/duyuru/kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-C5o8ln",
       "institution": "SSB",
-      "kind": "Erişilemiyor",
+      "kind": "İnceleme gerekli",
       "linked": [],
-      "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Eski SSB bağlantısı 404 döndü. Güncel kurum dizininden kontrol edilmeli."
+      "firstSeen": "2026-12-31T11:08:51.905Z",
+      "action": "Resmî koşullar incelenmeli"
     },
     {
       "title": "Savunma Sanayii Uygulamaları için Hidrojen Teknolojilerinin Geliştirilmesi (HİDROJEN) SAGA Çağrısı Süre Uzatımı",
@@ -553,19 +547,19 @@
       "title": "Çukurova Kalkınma Ajansı, Türkiye Sosyal Kapsayıcı Yeşil Geçiş ( SoGreen ) Geri Ödemeli Finansman Desteği İlanı 6 Nisan 2026 Pazartesi",
       "url": "https://www.karacadag.gov.tr/duyuru/27471/cukurova-kalkinma-ajansi-turkiye-sosyal-kapsayici-yesil-gecis-sogreen-geri-odemeli-finansman-destegi-ilani/",
       "institution": "Karacadağ Kalkınma Ajansı",
-      "kind": "İnceleme gerekli",
+      "kind": "İncelendi",
       "linked": [],
       "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Resmî koşullar incelenmeli"
+      "action": "SoGreen: KAYS 8 Mayıs, taahhütname 15 Mayıs 2026 tarihinde kapandı."
     },
     {
       "title": "MEVKA, 2026 Yılı Sogreen Sosyal Kapsayıcı Yeşil Geçiş Geri Ödemeli Finansman Desteği Programı İlanı 6 Nisan 2026 Pazartesi",
       "url": "https://www.karacadag.gov.tr/duyuru/27470/mevka-2026-yili-sogreen-sosyal-kapsayici-yesil-gecis-geri-odemeli-finansman-destegi-programi-ilani/",
       "institution": "Karacadağ Kalkınma Ajansı",
-      "kind": "Yeni çağrı adayı",
+      "kind": "İncelendi",
       "linked": [],
       "firstSeen": "2026-11-18T13:21:17.766Z",
-      "action": "Resmî koşullar incelenmeli"
+      "action": "SoGreen: KAYS 8 Mayıs, taahhütname 15 Mayıs 2026 tarihinde kapandı."
     },
     {
       "title": "Yerel Kalkınma Hamlesi Teşvik Programı 2026 Yılı Çağrı Duyurusu 19 Şubat 2026 Perşembe",
@@ -836,15 +830,6 @@
       "action": "Mevcut kayda bağlı"
     },
     {
-      "title": "1007 Programı Görünmezlik Yeteneği (GÖLGE) Projesi Çağrısı Açıldı",
-      "url": "https://tubitak.gov.tr/tr/duyuru/1007-programi-gorunmezlik-yetenegi-golge-projesi-cagrisi-acildi",
-      "institution": "TÜBİTAK",
-      "kind": "Yeni çağrı adayı",
-      "linked": [],
-      "firstSeen": "2026-12-24T18:03:01.280Z",
-      "action": "Resmî koşullar incelenmeli"
-    },
-    {
       "title": "1709-EUREKA-EUROSTARS 2027 Yılı 1. Çağrısı Açıldı",
       "url": "https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi",
       "institution": "TÜBİTAK",
@@ -910,24 +895,6 @@
       "action": "Resmî koşullar incelenmeli"
     },
     {
-      "title": "09.01.2026 Fotonik Entegre Devre Teknolojileri Saga Çağrısı",
-      "url": "https://www.ssb.gov.tr/duyuru/fotonik-entegre-devre-teknolojileri-saga-cagrisi-Zp2zmo",
-      "institution": "SSB",
-      "kind": "İnceleme gerekli",
-      "linked": [],
-      "firstSeen": "2026-12-31T11:08:51.905Z",
-      "action": "Resmî koşullar incelenmeli"
-    },
-    {
-      "title": "30.09.2025 Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ari) Saga Çağrısı Süre Uzatımı",
-      "url": "https://www.ssb.gov.tr/duyuru/kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-aKOByq",
-      "institution": "SSB",
-      "kind": "Değişiklik",
-      "linked": [],
-      "firstSeen": "2026-12-31T11:08:51.905Z",
-      "action": "Resmî koşullar incelenmeli"
-    },
-    {
       "title": "10.09.2025 2026 Yılı Yurtdışı Savunma Fuarlari Katılım Desteği Başvuruları Başladı!",
       "url": "https://www.ssb.gov.tr/duyuru/2026-yili-yurtdisi-savunma-fuarlari-katilim-destegi-basvurulari-basladi-sqw4Wl",
       "institution": "SSB",
@@ -939,15 +906,6 @@
     {
       "title": "18.07.2025 Savunma Sanayii Yatırım ve Geliştirme Faaliyetlerini Destekleme Programi Kredi Talebi Çağrısı",
       "url": "https://www.ssb.gov.tr/duyuru/savunma-sanayii-yatirim-ve-gelistirme-faaliyetlerini-destekleme-programi-kredi-talebi-cagrisi-PmRCAy",
-      "institution": "SSB",
-      "kind": "İnceleme gerekli",
-      "linked": [],
-      "firstSeen": "2026-12-31T11:08:51.905Z",
-      "action": "Resmî koşullar incelenmeli"
-    },
-    {
-      "title": "04.07.2025 Kimyasal Dekontaminasyon Atıklarına Yönelik Nötralizasyon Teknolojileri Geliştirilmesi (ari) Saga Çağrısı",
-      "url": "https://www.ssb.gov.tr/duyuru/kimyasal-dekontaminasyon-atiklarina-yonelik-notralizasyon-teknolojileri-gelistirilmesi-ari-saga-cagr-C5o8ln",
       "institution": "SSB",
       "kind": "İnceleme gerekli",
       "linked": [],
@@ -1016,12 +974,41 @@
       "linked": [],
       "firstSeen": "2026-12-31T11:08:51.905Z",
       "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "IPARD III – M7 ÇİFTLİK FAALİYETLERİNİN ÇEŞİTLENDİRİLMESİ VE İŞ GELİŞTİRME TEDBİRİ 13. ÇAĞRI BAŞVURU DOKÜMANLARINA İLİŞKİN AÇIKLAMA",
+      "url": "https://www.tkdk.gov.tr/Duyuru/ipard-iii-m7-ciftlik-faaliyetlerinin-cesitlendirilmesi-ve-is-gelistirme-tedbiri-13-cagri-basvuru-dokumanlarina-iliskin-aciklama-13238",
+      "institution": "TKDK",
+      "kind": "İnceleme gerekli",
+      "linked": [],
+      "firstSeen": "2026-12-31T11:16:39.480Z",
+      "action": "Resmî koşullar incelenmeli"
+    },
+    {
+      "title": "IPARD III PROGRAMI ON ÜÇÜNCÜ BAŞVURU ÇAĞRI İLANI YAYIMLANDI.",
+      "url": "https://www.tkdk.gov.tr/Duyuru/ipard-iii-programi-on-ucuncu-basvuru-cagri-ilani-yayimlandi-13232",
+      "institution": "TKDK",
+      "kind": "Yeni çağrı adayı",
+      "linked": [
+        "tkdk-ipard-iii-13"
+      ],
+      "firstSeen": "2026-12-31T11:16:39.480Z",
+      "action": "Mevcut kayda bağlı"
+    },
+    {
+      "title": "IPARD III 11. Çağrı dönemine ait Ödeme Talep Paketi Hazırlama Rehberi yayımlanmıştır.",
+      "url": "https://www.tkdk.gov.tr/Duyuru/ipard-iii-11-cagri-donemine-ait-odeme-talep-paketi-hazirlama-rehberi-yayimlanmistir-13231",
+      "institution": "TKDK",
+      "kind": "İnceleme gerekli",
+      "linked": [],
+      "firstSeen": "2026-12-31T11:16:39.480Z",
+      "action": "Resmî koşullar incelenmeli"
     }
   ],
   "alerts": [
-    "Ticaret Bakanlığı: art arda 2 başarısız kontrol",
-    "TKDK: art arda 74 başarısız kontrol",
-    "TKDK çağrı ilanları: art arda 74 başarısız kontrol",
-    "17 duyuru 24 saatten uzun süredir inceleme bekliyor"
+    "Ticaret Bakanlığı: art arda 3 başarısız kontrol",
+    "TKDK: art arda 75 başarısız kontrol",
+    "TKDK çağrı ilanları: art arda 75 başarısız kontrol",
+    "9 duyuru 24 saatten uzun süredir inceleme bekliyor"
   ]
 }
