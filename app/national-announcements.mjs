@@ -9,7 +9,7 @@ function normalized(value) {
     .trim();
 }
 
-const etkbMirrors = new Map([["1109", "30601"], ["1114", "30609"], ["1125", "30623"]]);
+const etkbMirrors = new Map([["1109", "30601"], ["1114", "30609"], ["1125", "30623"],["1133","30700"],["1131","30701"]]);
 // Reviewed KOSGEB news and programme pages describe the same specific 2026 rounds.
 const kosgebReviewedAliases = new Map([["9476", "9206"], ["9206", "9206"], ["9471", "9224"], ["9473", "9224"], ["9224", "9224"]]);
 export function nationalAnnouncementKey(url) {

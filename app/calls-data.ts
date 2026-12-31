@@ -553,6 +553,23 @@ const hit30Application = "Yatırım sunumu hit30@sanayi.gov.tr adresine gönderi
 
 export const calls: FundingCall[] = [
   {
+    id:"kosgeb-sel-2026",scope:"national",code:"KOSGEB · Acil Durumlar",title:"Sel ve taşkından etkilenen işletmelere faiz ve kâr payı desteği",
+    institution:"KOSGEB",institutionShort:"KOSGEB",status:"open",openDate:"2026-12-07",deadline:"2027-01-29",calendarDateOnly:true,
+    applicants:"Sel, taşkın veya benzeri afetlerden etkilendiği ve etkilerin sürdüğü yerel makamlarca belirlenen mikro ve küçük işletmeler. Orta işletmeler kapsamda değil.",
+    applicantGroups:["Özel sektör"],companyScale:["KOBİ","Mikro ve küçük işletme"],fundingAmount:"Mikro işletmeye 500 bin TL, küçük işletmeye 1 milyon TL kredi üst limiti. Anapara geri ödenir.",
+    fundingType:"Kredi faiz/kâr payı desteği",supportRate:"Faiz veya kâr payının %100’ü",duration:"24 ay vade, 6 ay ödemesiz dönem",
+    summary:"Afetten etkilenen mikro ve küçük işletmelerin işletme sermayesi için kredi maliyeti desteği.",objectives:["İşletme sermayesi ihtiyacını karşılamak"],eligibleCosts:["Kredi faizi veya kâr payı"],
+    application:"Anlaşmalı banka şubesine başvurun. KOSGEB resmî hasar tespit belgelerini bankaya iletir.",sourceUrl:"https://kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-taskin-ve-benzeri-felaketlerden-etkilenen-kobilere-faizkr-payi-destegi",sourceLabel:"KOSGEB · Acil Durumlar Desteği",verifiedAt:"2026-12-31",tags:["Afet","KOBİ"],sectors:["Sektörler Arası"]
+  },
+  {
+    id:"celtic-2027-spring",scope:"international",code:"EUREKA · CELTIC-NEXT 2027/1",title:"CELTIC-NEXT — 2027 Bahar Çağrısı",
+    institution:"EUREKA · CELTIC-NEXT",institutionShort:"EUREKA",status:"open",openDate:"2026-12-01",openingDateOnly:true,deadline:"2027-04-23T23:59:00+03:00",
+    applicants:"Şirketler, üniversiteler ve araştırma kuruluşları. Katılan her ülkeden en az bir sanayi ortağı bekleniyor.",applicantGroups:["Özel sektör","Üniversite / Araştırma"],companyScale:["Ölçek koşulu teyit edilmeli"],
+    fundingAmount:"Türkiye için tutar duyuruda belirtilmemiş.",fundingType:"Ulusal fonlama koşulları ayrıca kontrol edilmeli",summary:"Yeni nesil haberleşme, fotonik, yapay zekâ ve enerji verimliliği alanlarında uluslararası Ar-Ge ortaklığı.",
+    objectives:["Yeni ürün, süreç ve hizmet geliştirmek"],eligibleCosts:[],application:"Uluslararası öneriyi CELTIC-NEXT çağrı bağlantısından sunun. 25 Ocak yalnızca eşleştirme etkinliğine sunum göndermek içindir.",
+    sourceUrl:"https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi",sourceLabel:"TÜBİTAK · CELTIC-NEXT",verifiedAt:"2026-12-31",tags:["Enerji Verimliliği","6G"],themes:["Ar-Ge ve Yenilik","Enerji Verimliliği"],sectors:["Bilişim ve Yazılım"]
+  },
+  {
     id:"ira-sme-39",scope:"international",code:"IRA-SME 39 · TÜBİTAK 1071",title:"IRA-SME 39 — KOBİ’ler için uluslararası Ar-Ge iş birliği",
     institution:"TÜBİTAK · IRA-SME",institutionShort:"TÜBİTAK",status:"open",openDate:"2026-12-21",openingDateOnly:true,calendarDateOnly:true,deadline:"2027-03-31",
     followUpStages:[{title:"Ulusal başvuru",schedule:"7 Nisan 2027, 23.59 TSİ",access:"TÜBİTAK UIDB-PBS"},{title:"E-imza",schedule:"14 Nisan 2027, 23.59 TSİ",access:"Ulusal başvurunun elektronik imzası"}],

@@ -32,7 +32,7 @@ export default async function Home() {
   const watch = JSON.parse(await readFile('public/call-watch.json','utf8'));
   const displayed = applyRounds([...calendars.updated, ...calendars.discovered],Object.values(watch.rounds),snapshotTime).map(call => mergeMentoring1831Intake(call, feed.mentoring1831, snapshotTime));
   const reviewedUrls = displayed.flatMap(c => c.calendarSourceUrl ? [c, {sourceUrl:c.calendarSourceUrl}] : [c]);
-  const separated = new Set(watch.queue.filter((q:{kind:string;linked:string[]})=>q.kind==='Çağrı değil'||q.kind==='Değişiklik'||q.linked.length).map((q:{url:string})=>q.url));
+  const separated = new Set(watch.queue.filter((q:{kind:string;linked:string[]})=>['İncelendi','Erişilemiyor','Çağrı değil','Değişiklik'].includes(q.kind)||q.linked.length).map((q:{url:string})=>q.url));
   const discovered = unreviewedAnnouncements(reviewedUrls, (feed.calls as FundingCall[]).filter(c=>!separated.has(c.sourceUrl)));
   return <CallsExplorer calls={[...displayed, ...discovered]} sources={watch.sources} watch={watch} />;
 }

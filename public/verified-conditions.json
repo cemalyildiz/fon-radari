@@ -1,4 +1,6 @@
 {
+  "kosgeb-sel-2026":{"evidenceUrl":"https://kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-taskin-ve-benzeri-felaketlerden-etkilenen-kobilere-faizkr-payi-destegi","reviewedVersions":{"https://kosgeb.gov.tr/site/tr/genel/detay/9505/kosgebden-sel-taskin-ve-benzeri-felaketlerden-etkilenen-kobilere-faizkr-payi-destegi":{"hash":"5bca984769de8f3c762dec9f15118c4db554dcb0e677c0d483e2f8cbd0144144","documentHash":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}},"verifiedFields":["applicants","companyScale","openDate","deadline","fundingAmount","fundingType","supportRate","duration","application"]},
+  "celtic-2027-spring":{"evidenceUrl":"https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi","reviewedVersions":{"https://tubitak.gov.tr/tr/duyuru/eureka-celtic-next-2027-bahar-cagrisi-acildi":{"hash":"b9c8116b530a7cccbcb0e3042b395817a1b22ef2ade94598b332126314d226c7","documentHash":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}},"verifiedFields":["applicants","openDate","deadline"]},
   "ira-sme-39": {
     "evidenceUrl":"https://tubitak.gov.tr/sites/default/files/2026-12/IRASME_Ulusal_Kurallar_Dokumani.pdf",
     "additionalEvidence":["https://tubitak.gov.tr/tr/duyuru/ira-sme-39-cagrisi-basvuruya-acildi"],
@@ -177,8 +179,12 @@
     "verifiedFields": ["recordType", "applicants", "companyScale", "fundingAmount", "fundingType", "supportRate", "duration", "eligibleCosts", "application", "notice"]
   },
   "etkb-vap-2026": {
+    "reviewedVersions":{"https://duyuru.enerji.gov.tr/duyuru-detay?id=30701":{"hash":"37c94724961e49c2e0abbdbc43f63dcaf766d7da68c1a4c9a9726ac77f14ca9b","documentHash":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"},"https://duyuru.enerji.gov.tr/duyuru-detay?id=30700":{"hash":"33a6c2d9ac73e03539c832989b45c3c99c6072ee1c9e467e1235ed75996350b1","documentHash":"4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"}},
+    "fundingAmount":"2027 VAP destek tavanı 34.632.551 TL (2026: 27.092.663 TL). Yatırım tutarı 5 milyon TL üzerinde olmalı.",
+    "notice":"2027 kriterleri ilan edildi. Başvuru kabul durumunu EVDES üzerinden kontrol edin.",
+    "applicationLinks":[{"label":"2027 başvuru kriterleri","url":"https://duyuru.enerji.gov.tr/duyuru-detay?id=30700"},{"label":"2027 destek tavanları","url":"https://duyuru.enerji.gov.tr/duyuru-detay?id=30701"},{"label":"EVDES","url":"https://evdes.enerji.gov.tr/"}],
     "evidenceUrl": "https://duyuru.enerji.gov.tr/duyuru-detay?id=30609",
-    "additionalEvidence": ["https://enerji.gov.tr/Media/Dizin/BHIM/tr/Duyurular//2026_Yili_Enerji_Verimliligi_Destek_Bedelleri_202512311640.docx", "https://duyuru.enerji.gov.tr/duyuru-detay?id=30596", "https://evdes.enerji.gov.tr/Bildirim/Duyuru_Dosya_Getir?fileName=ETKB-EYS-USLE-011+Rev00.pdf", "https://duyuru.enerji.gov.tr/haber-detay?id=31866"],
+    "additionalEvidence": ["https://duyuru.enerji.gov.tr/duyuru-detay?id=30700","https://duyuru.enerji.gov.tr/duyuru-detay?id=30701","https://enerji.gov.tr/Media/Dizin/BHIM/tr/Duyurular//2026_Yili_Enerji_Verimliligi_Destek_Bedelleri_202512311640.docx", "https://duyuru.enerji.gov.tr/duyuru-detay?id=30596", "https://evdes.enerji.gov.tr/Bildirim/Duyuru_Dosya_Getir?fileName=ETKB-EYS-USLE-011+Rev00.pdf", "https://duyuru.enerji.gov.tr/haber-detay?id=31866"],
     "verifiedFields": ["recordType", "applicants", "companyScale", "fundingAmount", "fundingType", "supportRate", "duration", "eligibleCosts", "application", "notice"]
   },
   "karacadag-agyd-2026": {
@@ -576,10 +582,19 @@
     "verifiedFields": ["applicants", "companyScale", "fundingAmount", "fundingType", "supportRate", "duration", "openDate", "deadline", "application", "notice"]
   },
   "eurostars-call-12-2027": {
+    "reviewedVersions":{"https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi":{"hash":"e71e88607809626c9b499c3cb7e442c44033d845df5a171f357aa3b95cc70d7b","documentHash":"63896a169c38656b16ef9418f22f995eb89d098e930dd73dfa425f89381c31db"},"https://tubitak.gov.tr/sites/default/files/2026-12/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20271.pdf":{"hash":"326f95c03dcb4c4988851f1555999ea2838516fa43bf6c354f2925318f135d7d","documentHash":null}},
+    "verifiedAt":"2026-12-31","code":"1709 · EUROSTARS 2027/1 · Çağrı 12",
+    "fundingAmount":"Türkiye tarafı proje bütçesi en çok 600.000 €; Türk kurum ve kuruluşlarının ortaklı başvurusunda 850.000 €. Sermaye şirketi dışındaki kurumlar toplamda %50 ve 300.000 € sınırlarını aşamaz.",
+    "fundingType":"TÜBİTAK Ar-Ge hibesi","supportRate":"KOBİ %75, büyük şirket %60, kapsamdaki kamu ve araştırma kuruluşları %100.",
+    "applicants":"En az iki Eurostars ülkesinden iki bağımsız kuruluş, yenilikçi KOBİ liderliğinde başvurur. Türkiye’de üniversite ve uygun araştırma kuruluşları sermaye şirketiyle ortak katılabilir.",
+    "application":"Önce ortak uluslararası başvuru, ardından Türkiye’de kuruluş kaydı ve ulusal ön proje başvurusu yapılır.",
+    "eligibleCosts":["Ulusal çağrı belgesinde tanımlanan uygun Ar-Ge giderleri"],"notice":"4 milyon € ulusal çağrı bütçesidir; proje başına hibe değildir.",
+    "followUpStages":[{"title":"Kuruluş bazlı ön kayıt","schedule":"22 Mart 2027, 23.59 TSİ","access":"TÜBİTAK"},{"title":"Ulusal ön proje","schedule":"24 Mart 2027, 23.59 TSİ","access":"TÜBİTAK 1709"}],
+    "applicationLinks":[{"label":"TÜBİTAK 2027/1 duyurusu","url":"https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi"},{"label":"Ulusal çağrı belgesi","url":"https://tubitak.gov.tr/sites/default/files/2026-12/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20271.pdf"},{"label":"Eureka başvurusu","url":"https://myeurekaproject.org/"}],
     "applicantGroups": ["Özel sektör", "Üniversite / Araştırma"],
     "evidenceUrl": "https://www.eurekanetwork.org/programmes-and-calls/eurostars/eurostars-call-12-for-projects-deadline-march-2027/",
-    "additionalEvidence": ["https://tubitak.gov.tr/tr/destekler/sanayi/uluslararasi-ortakli-destek-programlari/1709-eureka-eurostars"],
-    "verifiedFields": ["applicants", "companyScale", "duration", "openDate", "deadline", "notice"]
+    "additionalEvidence": ["https://tubitak.gov.tr/tr/duyuru/1709-eureka-eurostars-2027-yili-1-cagrisi-acildi","https://tubitak.gov.tr/sites/default/files/2026-12/1709-EUREKA-EUROSTARS_CAGRI_DUYURUSU_20271.pdf"],
+    "verifiedFields": ["applicants", "companyScale", "duration", "openDate", "deadline", "notice","fundingAmount","supportRate","followUpStages"]
   },
   "eit-urban-mobility-strategic-innovation-cutoff-4": {
     "applicantGroups": ["Özel sektör", "Üniversite / Araştırma", "Kamu kurum / kuruluşu"],

@@ -334,13 +334,14 @@ test("Karacadağ technical assistance is non-cash; VAP rates do not imply a veri
   assert.ok(isNationalFundingCandidate("Enerji ve Karbon Azaltım (EKA) Destek Programı Başvuruları", "https://enerjiverimliligi.enerji.gov.tr/Home/DuyuruDetay?id=1125"));
   assert.deepEqual(enverAnnouncementLinks([{id:1125,duyuruBaslik:"EKA Destek Programı Başvuruları"}, {id:"bad",duyuruBaslik:"Hatalı"}]), [[null,"/Home/DuyuruDetay?id=1125","EKA Destek Programı Başvuruları"]]);
 });
-test("Eurostars draft national rates are visible but not verified; ARIS e-signature does not change first deadline", async () => {
+test("Eurostars 2027 national rates and stages; ARIS e-signature does not change first deadline", async () => {
   const reviews = JSON.parse(await readFile(new URL("../public/verified-conditions.json", import.meta.url), "utf8"));
   const reviewed = id => ({...calls.find(c => c.id === id), ...reviews[id]});
   const eurostars = reviewed("eurostars-call-12-2027");
-  assert.match(eurostars.supportRate, /geçici.*%75.*%60.*%100/);
-  assert.ok(verificationCoverage(eurostars).pendingFields.includes("supportRate"));
-  assert.ok(verificationCoverage(eurostars).pendingFields.includes("fundingAmount"));
+  assert.match(eurostars.supportRate, /%75.*%60.*%100/);
+  assert.ok(verificationCoverage(eurostars).verifiedCore.includes("supportRate"));
+  assert.match(eurostars.fundingAmount,/600.000.*850.000/);
+  assert.match(eurostars.followUpStages[1].schedule,/24 Mart 2027/);
   const aris = reviewed("tubitak-aris-2508-2026");
   assert.match(aris.followUpStages[0].schedule, /11\.59 TSİ.*23\.59 TSİ/);
   assert.equal(aris.deadline, "2026-12-21T23:59:00+03:00");

@@ -98,13 +98,16 @@ for(const row of Object.values(rounds)){
 const known=new Map();
 for(const c of byId.values())for(const url of [c.sourceUrl,c.calendarSourceUrl,c.evidenceUrl,...(c.additionalEvidence??[])])if(url){const ids=known.get(url)??[];ids.push(c.id);known.set(url,[...new Set(ids)])}
 const oldQueue=new Map((previous.queue??[]).map(x=>[x.url,x]));
+const decisions=JSON.parse(await readFile('scripts/announcement-decisions.json','utf8'));
 const queue=feed.calls.map(c=>{
   const url=c.sourceUrl, linked=[...new Set([...(known.get(url)??[]),...(noticeLinks.get(url)??[])])], kind=classify(c.title);
   const firstSeen=oldQueue.get(url)?.firstSeen??checkedAt;
+  if(/^https:\/\/arge\.ssb\.gov\.tr\/HaberDuyuru\?q=\d+$/.test(url))return {title:c.title,url,institution:c.institutionShort,kind:'Erişilemiyor',linked,firstSeen,action:'Eski SSB bağlantısı 404 döndü. Güncel kurum dizininden kontrol edilmeli.'};
+  if(!linked.length && decisions[url]?.title===c.title)return {title:c.title,url,institution:c.institutionShort,kind:'İncelendi',linked,firstSeen,action:decisions[url].note};
   return {title:c.title,url,institution:c.institutionShort,kind,linked,firstSeen,
     action:linked.length?'Mevcut kayda bağlı':kind==='Çağrı değil'?'Çağrı listesinden ayrıldı':'Resmî koşullar incelenmeli'};
 });
-const overdue=queue.filter(x=>!x.linked.length&&x.kind!=='Çağrı değil'&&Date.parse(checkedAt)-Date.parse(x.firstSeen)>86400000);
+const overdue=queue.filter(x=>!x.linked.length&&!['Çağrı değil','İncelendi'].includes(x.kind)&&Date.parse(checkedAt)-Date.parse(x.firstSeen)>86400000);
 if(overdue.length)alerts.push(overdue.length+' duyuru 24 saatten uzun süredir inceleme bekliyor');
 await writeFile('public/call-watch.json',JSON.stringify({checkedAt,sources,rounds,queue,alerts},null,2)+'\n');
 console.log(Object.keys(rounds).length+' dönem; '+queue.length+' sınıflandırılmış duyuru.',alerts);

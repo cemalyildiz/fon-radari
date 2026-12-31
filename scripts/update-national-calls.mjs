@@ -15,7 +15,7 @@ const sources = [
   ['DOĞAKA', 'https://www.dogaka.gov.tr/duyurular'],
   ['Ticaret Bakanlığı', 'https://ticaret.gov.tr/duyurular'],
   ['HIT-30', 'https://hit30.sanayi.gov.tr/cagrilar'],
-  ['SSB', 'https://arge.ssb.gov.tr/'],
+  ['SSB', 'https://www.ssb.gov.tr/duyurular'],
   ['TKDK', 'https://www.tkdk.gov.tr/'],
   ['TKDK çağrı ilanları', 'https://www.tkdk.gov.tr/ProjeIslemleri/CagriIlanArsiv'],
   ['Karacadağ Kalkınma Ajansı', 'https://www.karacadag.gov.tr/duyurular/1/duyurular/'],
@@ -77,7 +77,7 @@ for (const [institution, url] of sources) {
       if (failedPages === pages.length) throw new Error('Bakanlık duyuru arşivine erişilemedi');
       anchors = pages.flatMap(page => page.status === 'fulfilled' ? page.value : []);
     } else {
-      const response = isEnver ? await fetchEnver(url) :
+      const response = isEnver ? await fetchEnver(url) : institution.startsWith('TKDK') ? await fetchTkdk(url) :
         await fetch(url, { signal: AbortSignal.timeout(45000), headers: { 'User-Agent': 'FonRadari/1.0 official funding announcement monitor' } });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       if (isEnver) {
@@ -85,7 +85,7 @@ for (const [institution, url] of sources) {
         anchors = enverAnnouncementLinks(await response.json());
       } else {
         const html = await response.text();
-        if (html.length < 1000 || /captcha|access denied/i.test(html)) throw new Error('Kaynak okunamadı');
+        if (html.length < 1000 || /<title[^>]*>[^<]*(?:captcha|access denied|just a moment)/i.test(html)) throw new Error('Kaynak okunamadı');
         anchors = institution === 'TKDK çağrı ilanları' ? extractTkdkCallLinks(html) :
           html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi);
       }
@@ -103,6 +103,7 @@ for (const [institution, url] of sources) {
       if (institution === 'DOĞAKA' && link.pathname.startsWith('/duyuru/')) link.pathname = '/tr' + link.pathname;
       link.hash = '';
       const sourceUrl = link.href;
+      if(institution==='SSB' && !link.pathname.startsWith('/duyuru/'))continue;
       if (!isNationalFundingCandidate(title, sourceUrl)) continue;
       if (institution === 'Karacadağ Kalkınma Ajansı' && found >= 25) break;
       found++;
@@ -117,8 +118,20 @@ for (const [institution, url] of sources) {
       ? {...state[institution], url, attemptedAt: now, ok: false, found, error: `${failedPages} arşiv sayfası okunamadı`}
       : { url, checkedAt: now, attemptedAt: now, ok: true, found };
   } catch (error) {
-    state[institution] = { ...state[institution], url, attemptedAt: now, ok: false, error: error.message };
+    state[institution] = { ...state[institution], url, attemptedAt: now, ok: false, error: error.cause?.code??error.message };
     console.warn(`${institution}: ${error.message}`);
   }
+}
+async function fetchTkdk(url){
+  const failures=[];
+  for(const host of ['www.tkdk.gov.tr','tkdk.gov.tr']){
+    const target=new URL(url); target.hostname=host;
+    try{
+      const r=await fetch(target,{signal:AbortSignal.timeout(18000)});
+      if(r.ok && /^https:\/\/(www\.)?tkdk\.gov\.tr\//.test(r.url) && /IPARD/i.test(await r.clone().text()))return r;
+      failures.push(host+': HTTP '+r.status+' veya beklenmeyen sayfa');
+    }catch(e){failures.push(host+': '+(e.cause?.code??e.message))}
+  }
+  throw Error(failures.join('; '));
 }
 await writeFile(path, JSON.stringify({ attemptedAt: now, sources: state, calls: [...records.values()], calendars, mentoring1831 }, null, 2) + '\n');
